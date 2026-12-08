@@ -52,7 +52,9 @@
       "handrit",
       "onp",
       "skaldic",
-      "runor"
+      "vidensbank-runes",
+      "runor",
+      "jelling"
     ],
     "steps": [
       "Begin with one saga and record its title and translator.",
@@ -60,7 +62,9 @@
       "Explore the catalogue and notice the copying dates of manuscripts.",
       "Use a dictionary to investigate a word in context.",
       "Try a specialist poetry record and identify its editor.",
-      "Explore an inscription and preserve its identifier when taking notes."
+      "If you read Danish, begin with this introductory worksheet on runes, transliteration and source criticism. Its Jelling exercises distinguish a royal claim from evidence of wider religious practice.",
+      "Explore an inscription and preserve its identifier when taking notes.",
+      "Place the Jelling inscription in its monumental setting using UNESCO’s heritage record; compare the royal message with the questions raised by the worksheet."
     ],
     "question": "How does the kind of text change what you can reasonably ask it to tell you?",
     "episode_ids": [

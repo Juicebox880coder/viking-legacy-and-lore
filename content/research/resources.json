@@ -160,6 +160,24 @@
     "episode_ids": []
   },
   {
+    "id": "vidensbank-runes",
+    "title": "Viking Runes: The Runic Alphabet and Source Criticism",
+    "credit": "Vidensbank Universet Editorial Team",
+    "url": "https://vidensbankuniverset.dk/vikingernes-runer-runealfabet-og-kildekritik/",
+    "kind": "Educational worksheet",
+    "topic": "Runes & language",
+    "level": "Beginner",
+    "access": "Free online",
+    "summary": "A Danish-language introductory worksheet on the Younger Futhark, transliteration, translation and source criticism, with practical exercises on Harald Bluetooth’s Jelling Stone.",
+    "context": "Modern teaching material for grades 7–9, not a primary source or peer-reviewed scholarship. Use it as a starting point, then compare inscription records through Runor and the UNESCO Jelling heritage entry.",
+    "citation": "Vidensbank Universet Editorial Team. “Vikingernes runer – runealfabet og kildekritik” [Viking Runes: The Runic Alphabet and Source Criticism].",
+    "language": "Danish",
+    "rights": "Linked source only. No worksheet text or images reproduced. Free reading access does not imply permission to republish.",
+    "reviewed": "2026-12-08",
+    "status": "active",
+    "episode_ids": []
+  },
+  {
     "id": "runor",
     "title": "Runor: runic inscription research",
     "credit": "Swedish National Heritage Board and Uppsala University",
