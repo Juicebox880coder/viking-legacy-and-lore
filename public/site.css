@@ -400,7 +400,8 @@ summary { display:list-item; }
 .guide-table { width:100%;border-collapse:collapse;font:1rem/1.6 Georgia,serif; }
 .guide-table th,.guide-table td { text-align:left;padding:10px 12px;border-bottom:1px solid #494134; }
 .guide-table th { font:.8rem/1.5 Arial,sans-serif;color:#d5bd88; }
-.guide-table td:first-child { font-size:1.3rem; }
+@font-face { font-family:VLLRunic;src:url("/illustrated-guides/NotoSansRunic-Regular.ttf") format("truetype");font-display:swap;unicode-range:U+16A0-16FF; }
+.guide-table td:nth-child(2) { font-family:VLLRunic,serif;font-size:1.6rem; }
 .guide-card img { display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;margin-bottom:22px;background:#1c1b19; }
 .guide-card { display:flex;flex-direction:column; }
 .guide-card h2 { font-size:1.5rem;line-height:1.3; }
