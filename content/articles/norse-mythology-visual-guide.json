@@ -1,0 +1,123 @@
+{
+  "slug": "norse-mythology-visual-guide",
+  "title": "Norse mythology: a visual guide to stories and sources",
+  "description": "Meet the gods, explore Yggdrasil and Ragnarök, and learn why Norse mythology cannot be reduced to one definitive map.",
+  "intro": "The stories are extraordinary. A god pays for wisdom. A hammer disappears. A tree holds together a world already threatened with destruction. Yet Norse mythology reaches us through scattered witnesses, not a single ancient handbook. Use this guide as a doorway into the stories—and keep one question beside you: which source is telling this version?",
+  "path": "gods-and-myths",
+  "category": "Mythology guides",
+  "published": "2026-12-09",
+  "author": "Viking Legacy & Lore",
+  "episode_ids": [
+    "Buzzsprout-17269686"
+  ],
+  "sections": [
+    {
+      "heading": "01 · Start with the witnesses",
+      "text": "The Poetic Edda is a modern name for a collection of poems, many preserved in the thirteenth-century Icelandic manuscript called Codex Regius. The poems are not all the same age, and the surviving manuscript date does not date every story. Snorri Sturluson’s Edda, composed in the thirteenth century, arranges and explains myth within a work concerned with poetry. Both are indispensable; neither is an unfiltered recording of everything Viking Age people believed. Read a poem alongside a prose account and differences become part of the evidence, rather than mistakes to erase.",
+      "sources": [
+        "pettit",
+        "faulkes"
+      ]
+    },
+    {
+      "heading": "02 · Odin and Thor: follow the stories",
+      "text": "Odin’s pursuit of knowledge is inseparable from danger and sacrifice. In Hávamál, a speaker identified with Odin describes hanging on a tree and gaining runes. Thor’s hammer, meanwhile, is a weapon and a powerful narrative object: in Þrymskviða its theft sets the story in motion. These episodes do more than assign divine job titles. They create characters through risk, humiliation, ingenuity and violence. Read what each figure actually does in a particular poem before reaching for a modern label such as “god of wisdom” or “god of thunder.”",
+      "sources": [
+        "pettit",
+        "museum"
+      ],
+      "bullets": [
+        "Odin: a one-eyed seeker of wisdom, accompanied in the tradition by the ravens Huginn and Muninn.",
+        "Thor: the hammer Mjölnir marks his role as a defender who confronts threatening powers."
+      ]
+    },
+    {
+      "heading": "03 · Freyr, Freyja and a crowded sacred world",
+      "text": "The surviving tradition includes many divine figures and other powers. Freyr, Freyja and Njord are associated with the Vanir, while the Æsir include Odin and Thor. Freyr is linked with prosperity and fertility; Freyja’s roles extend beyond the familiar modern shorthand of a love goddess. Norns, valkyries, dwarfs and other beings also belong to these stories. A tidy family tree can help a reader remember names, but it can hide overlapping roles and disagreements. Nor should the best-preserved literary figures automatically be treated as the most important powers in every historical community.",
+      "sources": [
+        "museum",
+        "faulkes",
+        "grimnismal"
+      ],
+      "bullets": [
+        "Freyr: prosperity, fertility and well-being.",
+        "Freyja: in Grímnismál 14, she chooses half the slain; Odin receives the other half. Her dwelling is Fólkvangr."
+      ]
+    },
+    {
+      "heading": "04 · Yggdrasil: a powerful image, not an atlas",
+      "text": "Yggdrasil brings roots, branches, water, animals and cosmic vulnerability into one memorable image. Modern illustrations often turn it into a fixed chart of nine neatly separated worlds. That can be useful fantasy world-building, but it goes beyond the evidence. Eldar Heide’s study of contradictory cosmological descriptions shows why imposing a single geometry is difficult. Different texts arrange space differently, and relationships between this world and otherworldly places matter as much as position. Our illustration uses a tree as a modern visual metaphor for reading traditions. Its branches do not locate historical “realms.”",
+      "sources": [
+        "heide",
+        "museum"
+      ],
+      "bullets": [
+        "Yggdrasil: the great tree; its living structure is threatened and sustained.",
+        "The norns: powers associated with destiny, rather than a chart of predetermined modern personality types."
+      ]
+    },
+    {
+      "heading": "05 · Jötnar and Loki: resist simple opposites",
+      "text": "The beings commonly translated as giants are not simply a race of oversized villains. In Snorri’s account, relationships cross the boundaries between gods and jötnar through ancestry, marriage, visits and conflict. Loki is particularly difficult to confine to a simple moral category: he moves within the gods’ society while also causing profound harm. Rather than treating every encounter as a battle between good and evil, watch the obligations, exchanges and family connections in each episode. The tensions make better sense when the characters remain complicated.",
+      "sources": [
+        "faulkes"
+      ]
+    },
+    {
+      "heading": "06 · Ragnarök: destruction and what follows",
+      "text": "Ragnarök is remembered for catastrophe: bonds fail, enemies approach and divine figures meet their deaths. But Völuspá also looks beyond destruction toward a renewed earth. The ending therefore deserves more attention than a spectacular final battle. Compare the poem with Snorri’s prose treatment instead of combining both into a seamless script. Sequence, emphasis and the transmission of the text affect what a reader sees. A modern retelling may make deliberate choices between witnesses; an historical guide should make those choices visible.",
+      "sources": [
+        "pettit",
+        "faulkes"
+      ],
+      "bullets": [
+        "Völuspá: prophecy connects the world’s beginnings, crisis and renewal.",
+        "Ragnarök: the gods are vulnerable; the story continues beyond their final conflict."
+      ]
+    },
+    {
+      "heading": "07 · Separate a myth from evidence of worship",
+      "text": "A story, an image on an object and a ritual deposit answer different questions. Archaeology may show what was worn, buried or offered, while identifying a depicted figure can remain an interpretation. The Swedish History Museum emphasizes regional variation and the practical place of rites in ordinary life. Mythology should therefore open the way toward history, not replace it. Begin with a scholarly edition, read its introduction and notes, and compare museum evidence. Keep literary testimony, archaeological evidence and modern reconstruction distinct. That habit makes the old stories richer, not less compelling.",
+      "sources": [
+        "museum"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "pettit",
+      "title": "Edward Pettit, ed. and trans., The Poetic Edda: A Dual-Language Edition (2023)",
+      "url": "https://doi.org/10.11647/OBP.0308",
+      "note": "Scholarly open-access edition; consult the introduction and Völuspá, Hávamál and Þrymskviða. This article paraphrases rather than reproduces the translation."
+    },
+    {
+      "id": "faulkes",
+      "title": "Snorri Sturluson, Edda: Prologue and Gylfaginning, ed. Anthony Faulkes, 2nd ed. (2005)",
+      "url": "https://vsnr.org/editions/snorri-sturluson-edda-prologue-and-gylfaginning/",
+      "note": "Scholarly edition of a medieval textual witness, not a contemporary Viking Age religious manual; see Gylfaginning on the gods and Ragnarök."
+    },
+    {
+      "id": "heide",
+      "title": "Eldar Heide, “Contradictory cosmology in Old Norse myth and religion—but still a system?”, Maal og Minne 1 (2014), 102–143",
+      "url": "https://ojs.novus.no/index.php/MOM/article/view/226",
+      "note": "Scholarly analysis of competing cosmological descriptions; its proposed model is an interpretation, not consensus scripture."
+    },
+    {
+      "id": "museum",
+      "title": "Swedish History Museum, “Old Norse myths and sagas”",
+      "url": "https://historiska.se/en/explore-history/history-hub/old-norse-myths-and-sagas/",
+      "note": "Museum synthesis used for regional variation, divine figures and the distinction between practical religion and surviving literature."
+    },
+    {
+      "id": "grimnismal",
+      "title": "Grímnismál, stanza 14, in Edward Pettit, The Poetic Edda (2023)",
+      "url": "https://www.openbookpublishers.com/books/10.11647/obp.0308/chapters/10.11647/obp.0308.04",
+      "note": "Scholarly edition of the poem; the distinction between Freyja’s dwelling and her share of the slain is retained, without inventing selection criteria."
+    }
+  ],
+  "image": "/illustrated-guides/norse-mythology-visual-guide.webp",
+  "pin_image": "/illustrated-guides/norse-mythology-visual-guide-pin.png",
+  "image_alt": "An original editorial tree illustration above three reading pathways: poems, prose and objects. It is not a map of nine worlds.",
+  "image_caption": "Original modern editorial illustration. The tree evokes Yggdrasil without assigning realms to fixed positions; no archaeological object or medieval diagram is reproduced.",
+  "layout": "infographic"
+}

@@ -2,6 +2,7 @@
 import json,re
 from datetime import date
 from research import esc,SLUG,local_header
+from illustrated import render as render_article, article_card
 
 def generate(root,template,episodes,shell,card,episode_path,resources):
     eps={e['id']:e for e in episodes};refs={r['id']:r for r in resources};pages={}
@@ -24,22 +25,21 @@ def generate(root,template,episodes,shell,card,episode_path,resources):
         if date.fromisoformat(a['published'])>date.today():raise ValueError('Future article publication date')
         if a.get('draft'):continue
         articles.append(a);url='/articles/'+a['slug']+'/'
-        body=f'<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/articles/">Articles</a></nav><article class="reading-article"><header><div class="eyebrow">A reader’s guide</div><h1 class="page-title">{esc(a["title"])}</h1><p class="meta">By {esc(a["author"])} · <time datetime="{a["published"]}">{a["published"]}</time></p><p class="section-intro">{esc(a["intro"])}</p></header>'
-        used=[]
-        for section in a['sections']:
-            cites=[]
-            for id in section['sources']:
-                if id not in refs:raise ValueError('Article citation missing')
-                if id not in used:used.append(id)
-                cites.append(f'<a href="#source-{id}" aria-label="Source {used.index(id)+1}">[{used.index(id)+1}]</a>')
-            body+='<section><h2>'+esc(section['heading'])+'</h2><p>'+esc(section['text'])+' <span class="claim-citations">'+' '.join(cites)+'</span></p></section>'
-        body+='<section class="source-note"><h2>Sources &amp; further reading</h2><p>Original editorial guide by Viking Legacy &amp; Lore. Linked works remain credited to their creators; no affiliation or endorsement is implied. Sources consulted '+a['published']+'.</p><ol class="source-list">'
-        for id in used:
-            r=refs[id];body+=f'<li id="source-{id}"><a href="{esc(r["url"])}">{esc(r["citation"])}</a><p><a href="/library/#resource-{id}">Edition, access and rights notes →</a></p></li>'
-        body+='</ol><a class="text-link" href="/library/editorial/">How we source and credit →</a></section></article><section><h2>Listen further</h2><p>Related by subject; the episodes are not presented as sources for this article.</p><div class="grid">'+''.join(card(eps[id]) for id in a['episode_ids'] if id in eps)+'</div><div class="support-actions buttons"><a class="button button-secondary" href="/library/paths/'+a['path']+'/">Follow the reading path</a><a class="button button-secondary" href="/start/">New to the podcast? Start here</a></div></section>'
-        pages['articles/'+a['slug']+'/index.html']=wrap(a['title'],a['description'],url,body,'Article',{'headline':a['title'],'datePublished':a['published'],'author':{'@type':'Organization','name':a['author']},'mainEntityOfPage':'https://vikinglegacyandlore.com'+url})
+        body, metadata = render_article(a, refs, root)
+        selected=[eps[id] for id in a['episode_ids'] if id in eps]
+        body+='<section class="guide-next"><h2>Continue exploring</h2>'
+        if selected:body+='<p>Related by subject; the episodes are not presented as sources for this article.</p><div class="grid">'+''.join(card(e) for e in selected)+'</div>'
+        body+='<div class="support-actions buttons"><a class="button button-secondary" href="/library/paths/'+a['path']+'/">Follow the reading path</a><a class="button button-secondary" href="/articles/">Explore all illustrated guides</a><a class="button button-secondary" href="/start/">Start listening</a></div></section>'
+        page=wrap(a['title'],a['description'],url,body,'Article',metadata)
+        if a.get('image'):
+            for attr in ('property="og:image"','name="twitter:image"'):
+                page=re.sub('<meta '+attr+'[^>]*>', '<meta '+attr+' content="https://vikinglegacyandlore.com'+esc(a['pin_image'])+'">',page)
+            page=page.replace('</head>','<meta property="og:image:alt" content="'+esc(a['image_alt'])+'"><meta name="twitter:image:alt" content="'+esc(a['image_alt'])+'"></head>')
+        page=page.replace('<meta property="og:type" content="website">','<meta property="og:type" content="article">')
+        pages['articles/'+a['slug']+'/index.html']=page
+    articles.sort(key=lambda a:(not bool(a.get('image')),a['title']))
     body='<div class="eyebrow">Articles</div><h1 class="page-title">Follow the story. Find the source.</h1><p class="section-intro">Original reading guides to Viking history and Norse mythology, with visible citations and a route into the podcast.</p><div class="resource-grid">'
-    for a in articles:body+=f'<article class="resource-card"><h2><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a></h2><p>{esc(a["intro"])}</p><a class="text-link" href="/articles/{a["slug"]}/">Read the guide →</a></article>'
+    body+=''.join(article_card(a) for a in articles)
     body+='</div><div class="support-actions buttons"><a class="button button-secondary" href="/start/">Start listening</a><a class="button button-secondary" href="/library/">Explore the Norse Library</a></div>'
     pages['articles/index.html']=wrap('Viking History & Norse Mythology Articles','Original, cited guides to Viking history and Norse mythology with related podcast episodes and reading paths.','/articles/',body)
     return pages

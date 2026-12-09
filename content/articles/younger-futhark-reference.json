@@ -1,0 +1,189 @@
+{
+  "slug": "younger-futhark-reference",
+  "title": "Younger Futhark: a careful guide to the Viking Age’s sixteen runes",
+  "description": "A clear Younger Futhark chart with all sixteen long-branch runes, conventional transliteration and a practical guide to reading inscriptions responsibly.",
+  "intro": "A rune is a letter before it is a decorative symbol. The Younger Futhark gives us a way into Viking Age names, memorials and everyday writing—but recognising a shape is only the first step toward understanding an inscription. This reference keeps the alphabet, the scholarly reading and the translation distinct.",
+  "episode_ids": [],
+  "path": "sagas-and-language",
+  "sections": [
+    {
+      "heading": "1. Which alphabet are we looking at?",
+      "text": "The Viking Age’s characteristic rune-row is the sixteen-character Younger Futhark. It developed after the older, twenty-four-character system and was itself followed by expanded medieval usage. These are historical developments with approximate boundaries, not a switch thrown everywhere on one date. The University of Copenhagen places Viking Age runic usage broadly around AD 725–1075 and medieval runes around 1100–1400. Our illustration uses long-branch forms consistently. It does not combine them with Elder Futhark letters to produce an attractive but historically confused alphabet. Other regional and chronological forms belong in their own carefully labelled charts.",
+      "sources": [
+        "rune-copenhagen",
+        "rune-reading"
+      ]
+    },
+    {
+      "heading": "2. The sixteen-rune reference",
+      "text": "Read the chart from left to right across each row, then continue on the next. The small Latin character is a conventional transliteration label, not an instruction to replace that English letter with the rune. These are modern typeset reference forms; they are not a facsimile of one ancient object. The fourth label, ą, distinguishes it from the tenth rune, a. Other editorial systems and later sound values may use o for the fourth rune. The final ʀ must remain distinct from ordinary r when the relevant period and inscription require that distinction.",
+      "sources": [
+        "rune-principles",
+        "rune-museum"
+      ],
+      "table": {
+        "headers": [
+          "Position",
+          "Long-branch rune",
+          "Conventional transliteration"
+        ],
+        "rows": [
+          [
+            "1",
+            "ᚠ",
+            "f"
+          ],
+          [
+            "2",
+            "ᚢ",
+            "u"
+          ],
+          [
+            "3",
+            "ᚦ",
+            "þ"
+          ],
+          [
+            "4",
+            "ᚬ",
+            "ą"
+          ],
+          [
+            "5",
+            "ᚱ",
+            "r"
+          ],
+          [
+            "6",
+            "ᚴ",
+            "k"
+          ],
+          [
+            "7",
+            "ᚼ",
+            "h"
+          ],
+          [
+            "8",
+            "ᚾ",
+            "n"
+          ],
+          [
+            "9",
+            "ᛁ",
+            "i"
+          ],
+          [
+            "10",
+            "ᛅ",
+            "a"
+          ],
+          [
+            "11",
+            "ᛋ",
+            "s"
+          ],
+          [
+            "12",
+            "ᛏ",
+            "t"
+          ],
+          [
+            "13",
+            "ᛒ",
+            "b"
+          ],
+          [
+            "14",
+            "ᛘ",
+            "m"
+          ],
+          [
+            "15",
+            "ᛚ",
+            "l"
+          ],
+          [
+            "16",
+            "ᛦ",
+            "ʀ"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Sixteen signs, more than sixteen sounds",
+      "text": "A small alphabet does not mean a simple spoken language. Younger Futhark could use one rune for more than one sound: the k-rune could also represent g, and the t-rune could represent d. Context therefore matters. A label beneath a glyph is a filing aid for a reader, not a complete pronunciation lesson. The Viking Ship Museum’s introduction makes this economy of signs clear. That is also why typing a modern English sentence into an automatic “Viking translator” cannot establish historically correct Old Norse wording or authentic runic spelling.",
+      "sources": [
+        "rune-museum"
+      ]
+    },
+    {
+      "heading": "4. Follow the reading process",
+      "text": "Start with the object. A photograph, measured drawing or three-dimensional record may show whether a stroke is carved or merely damage. Next comes transliteration: recording the observed signs with agreed Latin characters. Editors then interpret the language and may present a normalised Old Norse text before translating its meaning. Each stage answers a different question. The Swedish National Heritage Board’s guidance recommends working from individual signs rather than forcing the inscription to match an expected formula. A translation can look smooth even where the underlying reading is uncertain; check the edition’s notes before treating it as a settled quotation.",
+      "sources": [
+        "rune-reading"
+      ],
+      "bullets": [
+        "Observe the carved signs and their condition.",
+        "Transliterate the signs using the edition’s conventions.",
+        "Interpret the language; distinguish normalisation from spelling.",
+        "Translate the meaning and preserve significant uncertainty."
+      ]
+    },
+    {
+      "heading": "5. Brackets matter as much as letters",
+      "text": "Scholarly editions deliberately retain information that decorative charts leave out. In the Swedish runic database’s system, parentheses can identify a damaged rune that can still be read with some confidence; square brackets can mark a lost sequence supplied from an older record. These are not interchangeable ornaments. Always consult that edition’s key, because conventions can differ. Our clean sixteen-sign grid introduces the script, while a documented inscription introduces the actual evidence. Keep both beside you: one helps you recognise forms, the other prevents recognition from turning into invention.",
+      "sources": [
+        "rune-principles"
+      ]
+    },
+    {
+      "heading": "6. What research can add beyond the words",
+      "text": "Runology also studies how inscriptions were made. In a 2023 Antiquity paper, Lisbeth M. Imer, Laila Kitzler Åhfeldt and Henrik Zedig combined three-dimensional scanning with orthographic and linguistic analysis to investigate stones associated with Queen Thyra. They argued that Jelling 2 and the Læborg stone were linked by the carver Ravnunge-Tue. This is an interpretation built from several kinds of evidence, not a conclusion obtainable by swapping runes for English letters. Their study is a useful next step after the chart: it shows why stroke shape, carving technique and language belong in the same investigation.",
+      "sources": [
+        "rune-thyra"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "rune-copenhagen",
+      "title": "University of Copenhagen, Department of Nordic Studies and Linguistics, “Runology”",
+      "url": "https://nors.ku.dk/english/research/runes/",
+      "note": "Consulted “Types of runic script”; approximate periods and twenty-four/sixteen-character distinction. Academic institutional introduction."
+    },
+    {
+      "id": "rune-reading",
+      "title": "Swedish National Heritage Board, “Att läsa runor och runinskrifter”",
+      "url": "https://www.raa.se/kulturarv/runor-och-runstenar/att-lasa-runor-och-runinskrifter/",
+      "note": "Consulted “Att läsa och tyda en runsten” and “Runrader och olika runformer”: reading stages and long-branch/short-twig forms. Swedish-language specialist guidance."
+    },
+    {
+      "id": "rune-principles",
+      "title": "Swedish National Heritage Board, “Begrepp och principer”",
+      "url": "https://www.raa.se/hitta-information/runor/begrepp-och-principer-for-translitterering/",
+      "note": "Consulted “Translittereringsprinciper” and “Specialtecken och textkritiska konventioner”. Its database labels the fourth rune o; our conventional introductory ą label follows the Roskilde reference and is explicitly distinguished."
+    },
+    {
+      "id": "rune-museum",
+      "title": "Viking Ship Museum, Roskilde, “Runes — an ancient alphabet”",
+      "url": "https://www.vikingeskibsmuseet.dk/en/professions/education/viking-age-people/runes",
+      "note": "Consulted sections on the Viking Age alphabet and sound sharing; its names table uses ą for the fourth rune. Museum introduction, not a mechanical English transliteration authority."
+    },
+    {
+      "id": "rune-thyra",
+      "title": "Lisbeth M. Imer, Laila Kitzler Åhfeldt and Henrik Zedig (2023), “A lady of leadership: 3D-scanning of runestones in search of Queen Thyra and the Jelling Dynasty,” Antiquity 97(395), 1262–1278",
+      "url": "https://doi.org/10.15184/aqy.2023.108",
+      "note": "Peer-reviewed research; consulted abstract, methods overview and attribution argument. Carver attribution is the authors’ reasoned conclusion, not certainty supplied by this chart."
+    }
+  ],
+  "published": "2026-12-09",
+  "author": "Viking Legacy & Lore",
+  "category": "Reference charts",
+  "image": "/illustrated-guides/younger-futhark-reference.webp",
+  "pin_image": "/illustrated-guides/younger-futhark-reference-pin.png",
+  "image_alt": "Sixteen long-branch Younger Futhark runes in order, each paired with its conventional transliteration; notes distinguish the ą and a runes, and ʀ from r.",
+  "image_caption": "Original controlled-typography reference chart. Long-branch Younger Futhark; modern reference forms, not an ancient inscription. Transliteration conventions and sound values vary by period and edition. The complete accessible table appears below.",
+  "layout": "infographic"
+}

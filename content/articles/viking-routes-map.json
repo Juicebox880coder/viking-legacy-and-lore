@@ -1,0 +1,93 @@
+{
+  "slug": "viking-routes-map",
+  "title": "Viking routes across the North Atlantic: reading the map and the evidence",
+  "description": "An illustrated guide to Norse Atlantic connections, Iceland and Greenland settlement, and what the archaeological date AD 1021 actually proves.",
+  "intro": "The North Atlantic looks empty on a small map. For the people who crossed it in the Viking Age, its islands could become places to land, build a farm and begin another voyage. Our map follows selected connections westward from Scandinavia. Read it as a guide to the evidence, not as a ship’s log.",
+  "episode_ids": [
+    "Buzzsprout-17850122"
+  ],
+  "path": "ships-and-horizons",
+  "sections": [
+    {
+      "heading": "1. Connections, not an empire",
+      "text": "The gold lines connect selected places associated with Norse Atlantic movement. They do not mark borders, a single expedition or compulsory stops. Ships could take different passages, and journeys went in both directions. A dot means “look here,” not “everyone landed at this exact coordinate.” Our modern coastline comes from Natural Earth; it helps locate the islands but does not reconstruct Viking Age shorelines. The geographical frame also leaves out the Baltic, eastern river networks and Mediterranean. This is one part of a much larger history, deliberately drawn at a scale where its islands remain readable.",
+      "sources": [
+        "map-data"
+      ]
+    },
+    {
+      "heading": "2. Islands already had histories",
+      "text": "Norway and the Northern Isles belonged to a connected maritime world, but the westward story was not simply a procession into empty places. Norse settlement in the Faroes is archaeologically associated with the ninth century. Environmental research complicates any claim that those settlers were the islands’ first inhabitants: a study of lake sediments found sheep DNA and faecal biomarkers around AD 500, centuries earlier. The evidence identifies human activity and introduced livestock, not the people’s names or language. Our Faroe marker therefore represents a Norse connection, without claiming a first discovery.",
+      "sources": [
+        "map-faroes"
+      ]
+    },
+    {
+      "heading": "3. Iceland: settlement is a process",
+      "text": "Iceland’s settlement belongs principally to the late ninth and early tenth centuries. Archaeologists investigate that process through buildings, finds, environmental change and volcanic ash layers that help order deposits. Davide Marco Zori’s scholarly overview explains how these kinds of evidence illuminate land-taking and the formation of society. A map arrow cannot contain that whole transformation. Families needed viable farms, grazing and working relationships with neighbours. Nor should a familiar traditional arrival year be mistaken for the foundation date of every farm. The Iceland label is a regional signpost, not a claim that one landing settled an island overnight.",
+      "sources": [
+        "map-iceland"
+      ]
+    },
+    {
+      "heading": "4. Greenland: look on the southwest coast",
+      "text": "The Norse settlements usually called Eastern and Western were both in southwestern Greenland. “Eastern” does not mean the island’s east coast. The traditional settlement date is around 985–986, associated in later Icelandic accounts with Erik the Red. Excavated farms and churchyards provide a different, material record. Research by Jette Arneborg and colleagues describes continuing sea connections with Iceland, Norway and Europe. Their study of human bone also shows dietary change over the centuries, reminding us that these communities adapted rather than simply freezing into a timeless Viking scene. The map highlights the southern settlement region, not the full extent of Norse activity.",
+      "sources": [
+        "map-greenland"
+      ]
+    },
+    {
+      "heading": "5. Newfoundland: what 1021 establishes",
+      "text": "At L’Anse aux Meadows, on Newfoundland’s northern tip, the map reaches a particularly firm chronological anchor. Margot Kuitems and colleagues dated three pieces of wood bearing evidence of metal-tool cutting to AD 1021. Their method identified the radiocarbon signal of a cosmic-ray event in 993 and counted the subsequent annual growth to the wood’s outer edge. This establishes Norse activity in a specific year. It does not establish the first arrival, identify Leif Erikson as the woodcutter or tell us how long the site remained in use. The Americas already had Indigenous histories; a European arrival is not the beginning of their story.",
+      "sources": [
+        "map-1021"
+      ]
+    },
+    {
+      "heading": "6. Keep the saga and the spade in conversation",
+      "text": "The Vinland narratives were written down centuries after the events they describe. They are important witnesses to remembered voyages, but their named people, routes and episodes should not all be treated as independently verified archaeology. The 1021 study explicitly separates its physical dating evidence from the later written tradition. Our final westward line consequently represents a broad connection, not a plotted itinerary from a saga. When comparing another map, ask what each symbol claims, which century it describes and what source would let you check it. A careful map leaves room for uncertainty; that makes the journey more interesting, not less.",
+      "sources": [
+        "map-1021"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "map-data",
+      "title": "Natural Earth, Terms of Use and 1:50m land dataset",
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "note": "Public-domain modern base geography, redrawn here. Equirectangular projection; connections are editorial schematics, not historical tracks."
+    },
+    {
+      "id": "map-faroes",
+      "title": "Curtin et al. (2021), “Sedimentary DNA and molecular evidence for early human occupation of the Faroe Islands,” Communications Earth & Environment 2, 253",
+      "url": "https://doi.org/10.1038/s43247-021-00318-0",
+      "note": "Abstract and introduction: sheep DNA and faecal biomarkers; estimated arrival around 500 CE, with a 370–610 CE 95% confidence interval."
+    },
+    {
+      "id": "map-iceland",
+      "title": "Davide Marco Zori (2016), “The Norse in Iceland,” The Oxford Handbook of Topics in Archaeology",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199935413.013.7",
+      "note": "Scholarly overview; discussion of settlement chronology, tephrochronology and environmental evidence. Publisher-hosted chapter; access may vary."
+    },
+    {
+      "id": "map-greenland",
+      "title": "J. Arneborg et al. (2002), “C-14 dating and the disappearance of Norsemen from Greenland,” Europhysics News 33, 77–80",
+      "url": "https://www.natmus.dk/fileadmin/user_upload/Editor/natmus/forskning/dokumenter/SILA/Projects/14carbonarticle.pdf",
+      "note": "Consulted pp. 77–78: settlement geography, later saga tradition, maritime connections and isotopic evidence. Its older terminology is not adopted here."
+    },
+    {
+      "id": "map-1021",
+      "title": "Margot Kuitems et al. (2022), “Evidence for European presence in the Americas in AD 1021,” Nature 601, 388–391",
+      "url": "https://doi.org/10.1038/s41586-021-03972-8",
+      "note": "Consulted publisher PDF via University of Groningen: pp. 388–390, methods and dating result. Online publication 20 October 2021; journal issue January 2022."
+    }
+  ],
+  "published": "2026-12-09",
+  "author": "Viking Legacy & Lore",
+  "category": "Historical maps",
+  "image": "/illustrated-guides/viking-routes-map.webp",
+  "pin_image": "/illustrated-guides/viking-routes-map-pin.png",
+  "image_alt": "Original North Atlantic map with labelled Norway, Shetland, Faroes, Iceland, southern Greenland and L’Anse aux Meadows; gold schematic connections and separate evidence notes.",
+  "image_caption": "Original editorial cartography using public-domain Natural Earth geography. Modern coastlines; dots are selected geographic anchors and gold lines are schematic connections, not exact sailing tracks or territorial borders."
+}

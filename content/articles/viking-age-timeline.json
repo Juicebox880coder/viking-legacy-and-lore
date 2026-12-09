@@ -1,0 +1,104 @@
+{
+  "slug": "viking-age-timeline",
+  "title": "The Viking Age: a timeline of travel, power and change",
+  "description": "A source-led Viking history overview, from early trading networks to 793, Jelling, Norse activity in 1021 and the limits of 1066.",
+  "intro": "A timeline can make the Viking Age look like a story with one opening raid and one final battle. The evidence tells a wider story. Farms, markets, voyages, forced migration, religious change and royal ambitions developed at different speeds. These selected milestones provide a framework—not a claim that every Scandinavian community entered or left an age together.",
+  "path": "first-steps",
+  "category": "Timelines",
+  "published": "2026-12-09",
+  "author": "Viking Legacy & Lore",
+  "episode_ids": [
+    "Buzzsprout-17503297"
+  ],
+  "sections": [
+    {
+      "heading": "Before 793 · The networks were already forming",
+      "text": "People did not suddenly discover travel when Lindisfarne was attacked. Trading places and connections around northern waters helped create the conditions for the better-documented expeditions that followed. Archaeologist Sven Kalmring places the rise of Scandinavian towns within networks of commerce, craft production, maritime movement and political patronage. That perspective shifts attention from a single raid to the infrastructure behind repeated journeys. Ships needed equipment, crews needed supplies, and traded goods needed places to change hands. The sea connected communities; it did not make them identical.",
+      "sources": [
+        "kalmring"
+      ]
+    },
+    {
+      "heading": "793 · Why Lindisfarne matters",
+      "text": "The attack on Lindisfarne is a conventional opening date, especially in English-language histories. Its importance lies partly in the survival of written testimony to violence against a prominent religious community. It does not establish the first Scandinavian overseas voyage, the first raid anywhere, or the beginning of an entirely new people. Museum and archaeological chronologies use different boundaries because they ask different questions. A dramatic documented incident is an excellent landmark, provided we resist turning it into a universal starting gun.",
+      "sources": [
+        "oslo",
+        "kalmring"
+      ]
+    },
+    {
+      "heading": "The ninth century · Movement had human costs",
+      "text": "Raiding and settlement belong beside trading in this history, not in separate stories that cancel each other out. The Museum of the Viking Age identifies Dublin as a major port in the trade in enslaved people during the later ninth century. For captives, those maritime connections meant separation and coercion. For other travellers they could mean opportunity or a new home. “Viking” is a useful shorthand, but it should not flatten differences between an armed expedition, a farming household, a merchant and an enslaved person. Asking who benefited—and who paid—is essential.",
+      "sources": [
+        "oslo"
+      ]
+    },
+    {
+      "heading": "The tenth century · Kings and Christianity",
+      "text": "The larger Jelling stone presents Harald Bluetooth’s achievements in monumental form, including the claim that he made the Danes Christian. The National Museum of Denmark dates its erection to around 965. This is evidence for a ruler’s public presentation of power and faith, not proof that every household converted at the same moment. Christians were present earlier, and practices changed unevenly. UNESCO’s account places Jelling within the intertwined growth of royal authority and religious transformation. When reading any royal monument, separate the claim being made from the much larger process it seeks to summarize.",
+      "sources": [
+        "jelling",
+        "unesco"
+      ]
+    },
+    {
+      "heading": "1021 · A precisely dated activity in North America",
+      "text": "At L’Anse aux Meadows, Newfoundland, Norse activity is not merely a possibility inferred from later saga writing. Kuitems and colleagues dated three pieces of worked wood to 1021 using tree rings and the radiocarbon signal associated with the atmospheric event of 993. This gives a remarkably precise year for woodcutting at the site. It does not identify the first arrival, establish how long every occupation lasted, or prove a vast permanent colony. North America already had Indigenous histories stretching far beyond this brief Norse presence. The achievement is a secure date for an activity, not a discovery claim over an empty continent.",
+      "sources": [
+        "kuitems"
+      ]
+    },
+    {
+      "heading": "1066 · A useful ending, within limits",
+      "text": "The death of Harald Hardrada at Stamford Bridge offers a memorable closing landmark. Yet the battle did not end Scandinavian seafaring or instantly transform everyday life throughout the North. The Viking Age is a period historians and archaeologists use to organize change, and its end varies with region and subject. England’s political chronology is only one view. For a broader picture, follow changes in settlement, religious institutions, kingship and economic organization alongside campaigns. A timeline should help readers see those overlapping processes rather than force them into a single dramatic ending.",
+      "sources": [
+        "oslo",
+        "kalmring"
+      ]
+    },
+    {
+      "heading": "Read across the dates · Three questions to keep asking",
+      "text": "First, what kind of evidence supports the date: an annal, a monument, a scientific measurement or an archaeological range? Second, whose experience does the event describe? A king’s memorial and a captive’s journey illuminate very different worlds. Third, is the date exact or approximate? The 1021 woodcutting result has a different precision from a century-long social transformation. Keep those distinctions visible as you explore maps, objects and stories. They turn a memorable sequence into a reliable starting point for deeper history.",
+      "sources": [
+        "kuitems",
+        "jelling"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "kalmring",
+      "title": "Sven Kalmring, Towns and Commerce in Viking-Age Scandinavia (Cambridge University Press, 2024), Introduction",
+      "url": "https://www.cambridge.org/core/books/abs/towns-and-commerce-in-vikingage-scandinavia/introduction/3E22E2A041AA5477D138FC416D5C0D36",
+      "note": "Scholarly archaeological synthesis of towns, networks and period boundaries."
+    },
+    {
+      "id": "oslo",
+      "title": "University of Oslo, Museum of the Viking Age, “A Quick Guide to the Viking Age”",
+      "url": "https://www.vikingtidsmuseet.no/english/viking-age/a-quick-guide-to-the-viking-age.html",
+      "note": "Museum overview used for periodization, Dublin and 1066. For the North American date, this article follows the primary Nature study rather than the museum’s approximate entry."
+    },
+    {
+      "id": "jelling",
+      "title": "National Museum of Denmark, “The Jelling Stone”",
+      "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/",
+      "note": "Museum interpretation of the monument and its approximate dating; royal claims are distinguished from population-wide conversion."
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO World Heritage Centre, “Jelling Mounds, Runic Stones and Church”",
+      "url": "https://whc.unesco.org/en/list/697",
+      "note": "Heritage documentation for the monument’s political and religious context."
+    },
+    {
+      "id": "kuitems",
+      "title": "Margot Kuitems et al., “Evidence for European presence in the Americas in AD 1021”, Nature 601 (2022), 388–391",
+      "url": "https://doi.org/10.1038/s41586-021-03972-8",
+      "note": "Peer-reviewed primary research, published online in 2021; dates Norse woodworking, not first arrival."
+    }
+  ],
+  "image": "/illustrated-guides/viking-age-timeline.webp",
+  "pin_image": "/illustrated-guides/viking-age-timeline-pin.png",
+  "image_alt": "Original illustrated chronology showing northern trade networks, Lindisfarne in 793, ninth-century movement, Jelling around 965, woodcutting in Newfoundland in 1021, and Stamford Bridge in 1066.",
+  "image_caption": "Original modern educational timeline. Selected milestones are not equally spaced in time; the Viking Age began and ended gradually, with regional variation."
+}

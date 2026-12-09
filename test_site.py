@@ -63,9 +63,29 @@ class SiteTests(unittest.TestCase):
             content=file.read_text()
             schema=next(json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>',content,re.S) if json.loads(x).get('@type')=='Article')
             self.assertIn('datePublished',schema);self.assertIn('author',schema)
-            self.assertIn('Sources &amp; further reading',content)
+            self.assertIn('Footnotes &amp; further reading',content)
             self.assertIn('href="#source-',content)
             self.assertIn('href="/start/"',content)
+    def test_illustrated_guide_footnotes_tables_and_assets(self):
+        from illustrated import render
+        a={'slug':'test-guide','title':'Test','description':'Test guide','intro':'Intro',
+           'author':'Viking Legacy & Lore','published':'2026-12-09',
+           'references':[{'id':'book','title':'A scholarly source','url':'https://example.org/book'}],
+           'sections':[{'heading':'Evidence','text':'<unsafe>','sources':['book'],
+                        'table':{'headers':['Rune','Sound'],'rows':[['ᚠ','f']]}}]}
+        html,schema=render(a,{},build.ROOT)
+        self.assertIn('&lt;unsafe&gt;',html)
+        self.assertIn('href="#source-book"',html)
+        self.assertIn('href="#cite-1-1"',html)
+        self.assertIn('<th scope="col">Rune</th>',html)
+        self.assertEqual(schema['citation'],['https://example.org/book'])
+        a['sections'][0]['sources']=['missing']
+        with self.assertRaisesRegex(ValueError,'citation missing'):render(a,{},build.ROOT)
+        a['sections'][0]['sources']=['book'];a['image']='/illustrated-guides/../cover.jpg'
+        with self.assertRaisesRegex(ValueError,'unsafe illustration'):render(a,{},build.ROOT)
+        a.pop('image');a['references'][0]['url']='javascript:alert(1)'
+        with self.assertRaisesRegex(ValueError,'HTTPS'):render(a,{},build.ROOT)
+
     def test_editorial_collections_have_context_credit_and_links(self):
         import editorial
         posts=editorial.load(build.ROOT,build.load_episodes())

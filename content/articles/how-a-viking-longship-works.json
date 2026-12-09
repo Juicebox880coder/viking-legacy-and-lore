@@ -1,0 +1,123 @@
+{
+  "slug": "how-a-viking-longship-works",
+  "title": "How a Viking Longship Works: Inside Skuldelev 2",
+  "description": "Explore the hull, mast support, sail, oars and steering of Skuldelev 2, with clear distinctions between excavated evidence and modern reconstruction.",
+  "intro": "A longship was a coordinated system of timber, iron, rope, cloth and people. To see how that system worked, we can start with one archaeological vessel rather than a mythical “standard Viking ship”: Skuldelev 2, a large warship whose remains were recovered from Roskilde Fjord.",
+  "path": "ships-and-horizons",
+  "category": "Historical Illustrations",
+  "published": "2026-12-09",
+  "author": "Viking Legacy & Lore",
+  "episode_ids": [
+    "Buzzsprout-17149679"
+  ],
+  "sections": [
+    {
+      "heading": "One ship, one archaeological starting point",
+      "text": "Tree-ring analysis dates the felling of timber used in Skuldelev 2 to 1042. The wood points to the Dublin–Waterford region of Ireland, and construction probably took place in Dublin. The reconstructed original dimensions are 29.28 metres long and 3.76 metres wide, with sixty oars. Only about a quarter of the vessel survives. Those figures describe an archaeological reconstruction from substantial but incomplete evidence, not a pristine ship recovered with all its fittings. Its very long, narrow form suited a warship; it should not stand in for the broader vessels used to carry heavy cargo.",
+      "sources": [
+        "bill"
+      ]
+    },
+    {
+      "heading": "An overlapping wooden shell",
+      "text": "Clinker construction joins the edges of neighbouring planks in overlapping runs, called strakes. These overlaps are a defining feature of the Nordic building tradition. Iron fastenings secure plank connections, while the keel and internal supporting timbers form other parts of the structure. The result should not be imagined as a modern steel hull translated into wood. The properties of the timber, the shape of each component and the way pieces meet matter together. Surviving fastener holes can help researchers reconstruct missing ironwork even when the metal itself has corroded away.",
+      "sources": [
+        "clinker",
+        "blacksmith"
+      ]
+    },
+    {
+      "heading": "Carrying the mast’s load",
+      "text": "A sail puts substantial force into its support. Inside Skuldelev 2, a long keelson carried the mast step and spread loads through the hull’s internal structure. This component was about 14.1 metres long and made in two parts. Knees helped hold it in position, and its joints had to work as the hull bent in waves. The important distinction is between the keel beneath the hull and the keelson inside it: they are not interchangeable names. Our diagram separates them and simplifies the surrounding timbers so the relationship remains visible.",
+      "sources": [
+        "bill"
+      ]
+    },
+    {
+      "heading": "A square sail that needed careful balance",
+      "text": "A square sail is not simply a sheet pushed directly downwind. Its angle and shape, the hull’s response and the rudder must work together when sailing across or toward the wind. The museum’s rigging research stresses that an unsuitable sail width can make a vessel turn persistently toward or away from the wind. Loading and ballast also affect handling. Few sail traces survive archaeologically, so the rig is reconstructed using comparative finds, working traditions and experiments. A neatly drawn sail must not be mistaken for an excavated sail whose exact dimensions are known.",
+      "sources": [
+        "rig"
+      ]
+    },
+    {
+      "heading": "Oars and steering: the crew is part of the mechanism",
+      "text": "Oars provided propulsion when conditions or manoeuvres made sailing unsuitable. A longship therefore combined two ways of moving, each requiring coordination. Steering, sail handling and the distribution of weight also interacted: the museum’s sailing guidance explains how moving weight forward or aft changes the vessel’s tendency to turn. Turning the bow through the wind requires sufficient momentum; turning the stern through it follows a different manoeuvre and sacrifices ground downwind. Seamanship meant managing those relationships, not simply pulling harder. The illustration shows the steering oar at the starboard stern, rather than a later centreline stern rudder.",
+      "sources": [
+        "trim",
+        "trials",
+        "features"
+      ]
+    },
+    {
+      "heading": "What the Sea Stallion can teach us",
+      "text": "The museum built the modern reconstruction Sea Stallion from Glendalough between 2000 and 2004. Its mast, yard and sail are reconstructed working solutions; the 112-square-metre sail belongs to that modern research vessel, not a surviving original from 1042. Voyages and trials test how the proposed system behaves. Researchers distinguish travelling voyages from repeatable trials under varying conditions, measuring turning, rowing and sailing rather than relying on a single spectacular speed. Such experiments establish credible possibilities and limitations. They cannot recover every decision made by the original crew or prove that a historical voyage followed one exact timetable.",
+      "sources": [
+        "reconstruction",
+        "trials"
+      ]
+    },
+    {
+      "heading": "Read the diagram in layers",
+      "text": "The main profile is an explanatory schematic, not a scale shipbuilding plan. Its purpose is to connect the visible sail to the hidden support beneath it and to distinguish propulsion from steering. The clinker inset shows the principle of overlapping planks, not every fastening detail. Reconstructed rigging is identified separately from archaeological hull evidence. That distinction is the heart of a useful historical illustration: it should help you understand a mechanism while leaving room for what remains uncertain. Skuldelev 2 was remarkable because its components worked together; the best way to appreciate it is to keep that whole system in view.",
+      "sources": [
+        "rig",
+        "reconstruction"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "bill",
+      "title": "Jan Bill, “Skuldelev 2,” Viking Ship Museum",
+      "url": "https://www.vikingeskibsmuseet.dk/en/professions/education/the-longships/findings-of-longships-from-the-viking-age/skuldelev-2",
+      "note": "Archaeologist’s account of dating, dimensions, preserved timbers and mast support."
+    },
+    {
+      "id": "clinker",
+      "title": "Viking Ship Museum, “UNESCO Nordic clinker boat traditions”",
+      "url": "https://www.vikingeskibsmuseet.dk/en/about-us/news-and-press/press-releases/unesco-have-inscribed-nordic-clinker-boat-traditions-on-the-list-of-intangible-heritage-of-humanity",
+      "note": "Definition and historical continuity of overlapping-plank construction."
+    },
+    {
+      "id": "blacksmith",
+      "title": "Viking Ship Museum, “Maritime Crafts – Blacksmith”",
+      "url": "https://www.vikingeskibsmuseet.dk/en/professions/boatyard/experimental-archaeological-research/maritime-crafts/blacksmith",
+      "note": "Archaeological evidence and reconstruction of iron fastenings."
+    },
+    {
+      "id": "rig",
+      "title": "Viking Ship Museum, “Maritime Technology – Sail and rigging”",
+      "url": "https://www.vikingeskibsmuseet.dk/en/professions/boatyard/experimental-archaeological-research/maritime-crafts/maritime-technology/sail-and-rigging",
+      "note": "Research summary with scholarly bibliography; evidence limits and rig balance."
+    },
+    {
+      "id": "trim",
+      "title": "Viking Ship Museum, “Sail and trim”",
+      "url": "https://www.vikingeskibsmuseet.dk/en/professions/education/knowledge-of-sailing/sail-and-trim",
+      "note": "Practical experimental evidence for trim, tacking and veering."
+    },
+    {
+      "id": "trials",
+      "title": "Poul Nygaard, “The archaeological experiment,” Viking Ship Museum (2007)",
+      "url": "https://www.vikingeskibsmuseet.dk/en/professions/education/method/the-archaeological-experiment",
+      "note": "Research methods separating experimental voyages from repeated sea trials."
+    },
+    {
+      "id": "features",
+      "title": "University College Cork, World-Tree Project, “Features of a Viking Ship”",
+      "url": "https://www.worldtreeproject.org/exhibits/show/ships/shipfeatures",
+      "note": "University research project explaining the component parts of Viking ships."
+    },
+    {
+      "id": "reconstruction",
+      "title": "Viking Ship Museum, “The Sea Stallion from Glendalough (Skuldelev 2)”",
+      "url": "https://www.vikingeskibsmuseet.dk/en/professions/boatyard/experimental-archaeological-research/ship-reconstruction/skuldelev-2/",
+      "note": "Reconstruction report and bibliography, including Bill et al., Welcome on board! (2007)."
+    }
+  ],
+  "image": "/illustrated-guides/how-a-viking-longship-works.webp",
+  "image_alt": "Charcoal and antique-gold technical plate explaining Skuldelev 2’s square sail, mast, internal keelson, overlapping hull planks and side steering oar.",
+  "image_caption": "Original explanatory schematic based on research into Skuldelev 2. Hull evidence and reconstructed rig are distinguished; details are simplified and not to scale.",
+  "pin_image": "/illustrated-guides/how-a-viking-longship-works-pin.png"
+}
