@@ -26,7 +26,18 @@ def generate(root,template,episodes,shell,card,episode_path,resources):
         if a.get('draft'):continue
         articles.append(a);url='/articles/'+a['slug']+'/'
         body, metadata = render_article(a, refs, root)
+        companion_posts = []
+        for key in a.get('companion_posts', []):
+            if not re.fullmatch(r'(?:blog|stories)/'+SLUG, key):
+                raise ValueError('Unsafe companion post path')
+            post = json.loads((root/'content'/(key+'.json')).read_text())
+            companion_posts.append((key, post))
+        if companion_posts:
+            body += '<section class="source-note"><h2>Read the story. Explore the setting.</h2><ul>'+''.join('<li><a href="/'+key+'/">'+esc(post['title'])+'</a> — '+esc(post['category'])+'</li>' for key,post in companion_posts)+'</ul></section>'
         selected=[eps[id] for id in a['episode_ids'] if id in eps]
+        if companion_posts and selected:
+            e=selected[0]
+            body=body.replace('</header>', '</header><p><a class="button button-primary" href="'+episode_path(e)+'#listen">Listen to the featured episode →</a></p>', 1)
         body+='<section class="guide-next"><h2>Continue exploring</h2>'
         if selected:body+='<p>Related by subject; the episodes are not presented as sources for this article.</p><div class="grid">'+''.join(card(e) for e in selected)+'</div>'
         body+='<div class="support-actions buttons"><a class="button button-secondary" href="/library/paths/'+a['path']+'/">Follow the reading path</a><a class="button button-secondary" href="/articles/">Explore all illustrated guides</a><a class="button button-secondary" href="/start/">Start listening</a></div></section>'

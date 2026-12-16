@@ -157,6 +157,17 @@ def build():
     for e in episodes:
         name=path(e).lstrip('/')+'index.html'
         generated[name]=generated[name].replace('<section id="notes">',editorial.episode_links(e['id'],posts)+'<section id="notes">')
+    # Connect a guide back from its explicitly selected episodes and excerpts.
+    for file in sorted((ROOT/'content/articles').glob('*.json')):
+        guide=json.loads(file.read_text())
+        if guide.get('draft') or not guide.get('companion_posts'):continue
+        guide_url='/articles/'+guide['slug']+'/'
+        link='<section class="source-note"><h2>Story and historical context</h2><p><a class="text-link" href="'+guide_url+'">'+esc(guide['title'])+' →</a></p></section>'
+        targets=[key+'/index.html' for key in guide['companion_posts']]
+        targets += [path(e).lstrip('/')+'index.html' for e in episodes if e['id'] in guide['episode_ids']]
+        for target in targets:
+            if target not in generated:raise ValueError('Missing guide companion: '+target)
+            generated[target]=generated[target].replace('</main>',link+'</main>',1)
     for name in generated:
         generated[name]=enrich_page(generated[name],'/'+name.removesuffix('index.html'))
     error=page_shell(template,'Page not found','Find your way back to the Viking Legacy & Lore homepage or episode archive.','/404.html','<section><div class="eyebrow">404 · Page not found</div><h1 class="page-title">This path has yet to be charted.</h1><p class="section-intro">The page you’re looking for could not be found. Choose a path below to continue exploring.</p><div class="support-actions buttons"><a class="button button-primary" href="/">Return home</a><a class="button button-secondary" href="/episodes/">Find an episode</a></div></section>')
