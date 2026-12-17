@@ -43,7 +43,15 @@ class SiteTests(unittest.TestCase):
             root=Path(folder)
             for name in ('content','public'):shutil.copytree(original/name,root/name)
             for name in ('homepage.json','homepage.template.html','.generated-pages.json'):shutil.copy(original/name,root/name)
-            p=root/'content/episodes/17269686.json';e=json.loads(p.read_text());e['draft']=True;p.write_text(json.dumps(e));build.ROOT=root;build.PUBLIC=root/'public'
+            p=root/'content/episodes/17269686.json';e=json.loads(p.read_text());e['draft']=True;p.write_text(json.dumps(e))
+            # Detach dependent excerpts in this temporary fixture before unpublishing.
+            # Production validation must still reject links to unavailable episodes.
+            for kind in ('blog','stories'):
+                for post_path in (root/'content'/kind).glob('*.json'):
+                    post=json.loads(post_path.read_text())
+                    if post.get('episode_id')==e['id']:
+                        post['episode_id']=None;post_path.write_text(json.dumps(post))
+            build.ROOT=root;build.PUBLIC=root/'public'
             try:
                 build.build();self.assertFalse((build.PUBLIC/build.path(e).lstrip('/')/'index.html').exists())
                 self.assertNotIn(build.path(e),(build.PUBLIC/'sitemap.xml').read_text())
