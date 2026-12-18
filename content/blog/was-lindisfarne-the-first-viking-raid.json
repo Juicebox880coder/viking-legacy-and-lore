@@ -1,0 +1,42 @@
+{
+  "published": "2026-12-18",
+  "author": "T.R. Pomeroy",
+  "episode_id": "Buzzsprout-17503297",
+  "source_title": "Ep. 16 Viking Age Origin",
+  "kind": "blog",
+  "slug": "was-lindisfarne-the-first-viking-raid",
+  "title": "Was Lindisfarne the First Viking Raid?",
+  "summary": "Three ships. A king’s reeve who never came home. And a date that looks a lot more certain on a timeline than it does in the record.",
+  "category": "History & interpretation",
+  "paragraphs": [
+    "You’ve been told the Viking Age began in 793 with a brutal raid. But what if that wasn’t the beginning… just the boom?",
+    "There’s a reason Lindisfarne was remembered—it had writers.",
+    "Monks recorded the horror. Chroniclers immortalized it. Alcuin wrote to the king of Northumbria and the bishop of Lindisfarne.",
+    "But what about the raids that went unrecorded? No scribes? No quills dipped in trauma?",
+    "The Anglo-Saxon Chronicle tells us that three ships of Northmen arrived in the days of King Beorhtric. When the king’s reeve rode out to meet them, they killed him. We call the place Portland, in Dorset. You’ll often see the year given as 789. That would put it four years before Lindisfarne. But we can’t pin it down that closely.",
+    "Did the Viking Age begin when the monks screamed… or is that just where we start telling the story?",
+    "Imagine it for a moment. The wind bites harder when the grain runs low. His name doesn’t matter. He could’ve been your great-great-grandfather, or just another forgotten name carved into a weather-warped stave. But right now, he’s watching his wife count barley like it’s gold dust. Their two boys haven’t eaten in a day. The baby won’t stop crying.",
+    "Snow creaks underfoot. A neighbor stands in the doorway—cloak stiff with frost, eyes sharper than they were yesterday.",
+    "“They say the monks on the coast don’t even lock their doors. And their gods don’t fight back.”",
+    "It’s a whisper. A rumor. A maybe. But hunger does something to a man. It strips out hesitation, rewires the soul. And across the sea? Silver. Wheat. Warmth.",
+    "“We don’t need to conquer. Just borrow a boat. Come back with enough to make it through.”",
+    "But history doesn’t care about your intentions. Just your impact. Because what if that first raid didn’t just feed the village? What if it sparked a fire across the North?"
+  ],
+  "context": "The raid on Lindisfarne in 793 is well documented. The encounter at Portland could fall anywhere in Beorhtric’s reign, roughly 786–802. We don’t know whether those men came to raid or even whether they arrived before the attack on the monastery. The hungry family and the neighbor’s offer are imagined. The story explores hunger as a motive. Gaps in the record can’t tell us whether earlier raids took place.",
+  "editorial_note": "The opening and historical discussion are paired with the manuscript’s imagined scene. The Portland date is uncertain. The location comes from later tradition. The question about missing witnesses has been shortened to avoid assuming their fate.",
+  "sources": [
+    {
+      "title": "English Heritage — History of Lindisfarne Priory",
+      "url": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/",
+      "note": "The 793 attack and Alcuin’s letters to Northumbria."
+    },
+    {
+      "title": "The Earliest Wave of Viking Activity? The Norwegian Evidence Revisited — European Journal of Archaeology",
+      "url": "https://www.cambridge.org/core/journals/european-journal-of-archaeology/article/earliest-wave-of-viking-activity-the-norwegian-evidence-revisited/C2A3AB5F0C962CFB700EEAF24970BE49",
+      "note": "The opening discussion explains the uncertainty around 789 and the death of the reeve."
+    }
+  ],
+  "related": [
+    "stories/thormund-what-came-ashore"
+  ]
+}
