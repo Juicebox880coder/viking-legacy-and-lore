@@ -1,0 +1,44 @@
+{
+  "author": "T.R. Pomeroy",
+  "published": "2026-12-19",
+  "episode_id": "Buzzsprout-18746774",
+  "source_title": "Ep. 28 Ukraine",
+  "kind": "blog",
+  "slug": "kyiv-viking-trade-route-dnieper-rapids",
+  "title": "How Did Viking Traders Get Past the Dnieper Rapids?",
+  "summary": "Follow the river south from Kyiv until the water runs white. Now imagine getting out and hauling your boat.",
+  "category": "Trade & travel",
+  "paragraphs": [
+    "Now imagine the map of Europe a thousand years ago. Snow-covered forests in the north. Deep rivers running south, carving through the land like blue snakes.",
+    "The Vikings sailed through Europe, following rivers like the Dnieper. But they walked, too. Sometimes they took the boat with them.",
+    "They found a way to link it all. Scandinavia. The Baltic Sea. The Dnieper River. The Black Sea. Constantinople.",
+    "This highway of rivers turned Kyiv into a crossroads. And the Dnieper runs through the heart of Ukraine.",
+    "In Kyiv, you could buy a new boat. The Byzantine emperor Constantine VII tells us that Slavic boatbuilders cut trees in winter. Come the thaw, they floated the hollowed-out hulls down to Kyiv. The Rus’ bought them and fitted them out with gear from their old boats.",
+    "But the river wasn’t easy. South of Kyiv, the Dnieper had deadly rapids—places where the water tore boats apart like paper. At some of those rapids, the Rus’ had to do something almost unbelievable. They dragged their boats over land.",
+    "Imagine it. Men pulling a boat across dirt and stones. Sweat mixing with dust. And all around them, danger—raiders watching for a chance to strike.",
+    "These treks were backbreaking, terrifying, and legendary.",
+    "But they made the route possible. As the years passed, Kyiv grew into a shining center of trade and diplomacy."
+  ],
+  "context": "The route from the Baltic to the Black Sea linked lakes and rivers by overland crossings called portages. Constantine VII describes one tenth-century journey in stages. The crew hauling the boat here is an imagined scene. The Rus’ included people of different backgrounds.",
+  "editorial_note": "The manuscript’s river journey is condensed. The account of buying hulls at Kyiv clarifies why the crews could change vessels. The portage scene leaves out the speculative oxen and uses riverboats in keeping with Constantine’s account.",
+  "sources": [
+    {
+      "title": "Arkadii Zhukovsky, “Varangian route,” Encyclopedia of Ukraine, vol. 5 (1993)",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CV%5CA%5CVarangianroute.htm",
+      "note": "Traces the waterways and portages between Scandinavia and Constantinople and explains Kyiv’s importance."
+    },
+    {
+      "title": "Constantine VII, De administrando imperio, chapter 9",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Ukraine/_Topics/history/_Texts/SICUFCD/1%2A.html",
+      "note": "The passage on boatbuilding and fitting out hulls at Kyiv appears under Constantine Porphyrogenitus in this collection of translated excerpts."
+    },
+    {
+      "title": "David Alexander McCullough, Investigating Portages in the Norse Maritime Landscape of Scotland and the Isles (University of Glasgow, 2000), pp. 38–40",
+      "url": "https://files.core.ac.uk/download/pdf/266981981.pdf#page=60",
+      "note": "Discusses the rapids, the boats described by Constantine and the danger of attack during portages."
+    }
+  ],
+  "related": [
+    "stories/marki-the-great-city-on-the-river"
+  ]
+}
