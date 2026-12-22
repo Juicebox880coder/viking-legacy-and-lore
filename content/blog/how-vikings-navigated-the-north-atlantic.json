@@ -1,0 +1,45 @@
+{
+  "author": "T.R. Pomeroy",
+  "published": "2026-12-22",
+  "source_title": "Ep. 36 10 things the Vikings did better",
+  "episode_id": "Buzzsprout-18842527",
+  "kind": "blog",
+  "slug": "how-vikings-navigated-the-north-atlantic",
+  "title": "How Did Vikings Navigate the North Atlantic?",
+  "summary": "A seabird, a break in the clouds, the smell of smoke. How much can you learn about where you are before you see land?",
+  "category": "Voyages & navigation",
+  "paragraphs": [
+    "Imagine standing on a cold shoreline in the year 900. The sea is iron-gray. A narrow ship slices through the mist. Fifty men row in perfect rhythm, guided not by compass… but by memory, sun, stars, and instinct.",
+    "The Vikings sailed enormous distances across open ocean, often far beyond the sight of land. Their journeys carried them across the cold, unpredictable waters of the North Atlantic and deep into unfamiliar seas.",
+    "Viking sailors relied on a deep knowledge of the natural world.",
+    "During the day, the sun gave direction across the sky. At night, the stars became their compass. Familiar constellations helped sailors maintain direction as their ships moved across vast, dark waters.",
+    "Birds also offered clues. If certain seabirds appeared, it often meant land was nearby.",
+    "But what if the sky was covered in clouds? Some researchers have suggested that a crystal like Iceland spar could help a sailor find the hidden sun by detecting polarized light. In the lab, the crystal can reveal the direction of polarization. Did Viking sailors actually use one? We don’t know.",
+    "Using this blend of observation, experience, and intuition, Viking crews crossed the North Atlantic again and again. They sailed between Norway, Iceland and Greenland.",
+    "Even modern sailors, with advanced instruments and satellite navigation, treat these waters with respect.",
+    "Once you can navigate the seas… you can begin to connect the world."
+  ],
+  "context": "The opening shoreline is imagined. The Viking Ship Museum describes how experienced sailors could read the sky and the behavior of birds. The sunstone theory has experimental support, but no crystal has been securely identified as a Viking navigator’s instrument.",
+  "editorial_note": "The opening scene and the fifth entry in the countdown are paired here. The limits of the evidence for sunstones are made explicit, and the passage on sensing swells through the hull is omitted.",
+  "sources": [
+    {
+      "title": "Viking Ship Museum, Roskilde — Nature and Sense Navigation",
+      "url": "https://www.vikingeskibsmuseet.dk/en/professions/education/knowledge-of-sailing/nature-and-sense-navigation",
+      "note": "How sailors could use the sun, stars, birds and familiar coastal landmarks."
+    },
+    {
+      "title": "Viking Ship Museum, Roskilde — Instrument navigation in the Viking Age?",
+      "url": "https://www.vikingeskibsmuseet.dk/en/professions/education/knowledge-of-sailing/instrument-navigation-in-the-viking-age",
+      "note": "The museum discusses the gap between saga references and archaeological evidence."
+    },
+    {
+      "title": "Viking Sunstones: Possibility or Just a Myth? — Bulletin of the American Astronomical Society",
+      "url": "https://baas.aas.org/pub/2023n6i104p02",
+      "note": "A laboratory demonstration of how calcite responds to polarized light."
+    }
+  ],
+  "related": [
+    "stories/longship-the-sound-of-coming-home",
+    "blog/leif-erikson-two-sagas-one-voyage"
+  ]
+}
