@@ -1,0 +1,52 @@
+{
+  "published": "2026-12-25",
+  "author": "T.R. Pomeroy",
+  "kind": "blog",
+  "slug": "erik-the-red-greenland-fourteen-ships",
+  "title": "Erik the Red and the Fourteen Ships That Reached Greenland",
+  "category": "Voyages & exploration",
+  "summary": "Twenty-five ships sailed from Iceland. What happened to the other eleven?",
+  "episode_id": "Buzzsprout-19349186",
+  "source_title": "Ep 49 Erik the Red",
+  "paragraphs": [
+    "Most men get one shot at life. One stretch of land to call their own… one place where they call home.",
+    "But Erik the Red?",
+    "He left Norway with his father. Years later, after a feud in Iceland, Erik himself was outlawed.",
+    "And here’s where the fascination with Erik the Red takes root.",
+    "Most men would break or shrink. Most men would disappear into the cold, fade into a life no one would remember.",
+    "But Erik didn’t break.",
+    "Erik had heard of land spotted by a sailor. He took all he had, that story, and he sailed west.",
+    "There were no guarantees. Just a direction and a few clues.",
+    "The Saga of Erik the Red tells us he spent three winters there, exploring the coast, figuring out where the best place for a settlement or settlements would be.",
+    "He returns to Iceland on a mission. He tells them stories of a place he calls… Greenland. The way the saga tells it, people would be more willing to go if the land had a good name.",
+    "He paints a picture of opportunity and adventure. Twenty-five ships set out.",
+    "Only fourteen made it to Greenland. Some were driven back. Others were lost.",
+    "Around 985, Norse families began settling in what we call the Eastern Settlement and the Western Settlement. Both were on Greenland’s southwest coast.",
+    "Farms were managed. Livestock multiplied. And trade routes were established. Walrus tusks went to Europe.",
+    "Erik turned exile, punishment, a sentence placed on him by society, into opportunity and expansion… And he built something that outlived him for generations."
+  ],
+  "context": "The ship count comes from a medieval account. It tells us how many arrived, but gives no breakdown of the eleven that failed to reach Greenland. Excavated farms and radiocarbon dates show that people still lived in the Eastern Settlement in the fifteenth century.",
+  "editorial_note": "The opening and voyage sections are joined here. The manuscript’s “only 14 survived” has been corrected to distinguish ships driven back from ships lost.",
+  "sources": [
+    {
+      "title": "Icelandic Saga Database — The Saga of Erik the Red, chapter 2",
+      "url": "https://sagadb.org/eiriks_saga_rauda.on#2",
+      "note": "The Old Norse text recounts the feud, the three winters, the naming of Greenland and the voyage from Iceland."
+    },
+    {
+      "title": "Fridtjof Nansen — In Northern Mists, volume I",
+      "url": "https://www.gutenberg.org/cache/epub/40633/pg40633-images.html",
+      "note": "An English account of the voyage preserves the distinction between ships forced back and ships lost."
+    },
+    {
+      "title": "National Museum of Denmark — Norse Greenland",
+      "url": "https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/norse/",
+      "note": "The evidence for farming, trade and the duration of the two Norse settlements."
+    }
+  ],
+  "related": [
+    "stories/erik-the-sea-of-exile",
+    "blog/leif-erikson-two-sagas-one-voyage",
+    "blog/how-vikings-navigated-the-north-atlantic"
+  ]
+}
