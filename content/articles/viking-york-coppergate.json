@@ -1,0 +1,56 @@
+{
+  "slug": "viking-york-coppergate",
+  "city": "York",
+  "country": "England",
+  "region": "United Kingdom",
+  "title": "Viking York beneath your feet at Coppergate",
+  "description": "Look through the glass at Coppergate and see what an antler comb can tell you about a morning in Viking York.",
+  "intro": "In York, England, the shops at Coppergate stand above a Viking Age neighbourhood known to archaeologists through its workshops, houses and backyards. Step inside the JORVIK Viking Centre and look down through the glass. You’re standing over the remains of a blacksmith’s home.",
+  "path": "reading-archaeology",
+  "episode_ids": [],
+  "sections": [
+    {
+      "heading": "Start with the floor",
+      "text": "Give the floor a minute. There’s a whole street waiting for you on the ride, complete with voices and smells, and it’s tempting to get straight to it. Before you go, pick out the line of a wall. Keep an eye out for it when the street comes to life.\n\nBetween 1976 and 1981, archaeologists dug into the ground at Coppergate. In the wet soil between York’s rivers, oxygen was scarce. Wood that would have rotted away in drier ground survived. That’s why we can talk about the shape of someone’s home here, right down to where its walls stood.",
+      "sources": [
+        "visit",
+        "soil"
+      ]
+    },
+    {
+      "heading": "Who cut all those teeth?",
+      "text": "Think about the last time you broke a tooth off a plastic comb. Did you even stop to wonder how the teeth got there?\n\nTry making one from antler.\n\nViking Age craftspeople could assemble a comb from several small plates of deer antler. Look closely at the join between two plates and imagine trying to keep the teeth evenly spaced as you work across it. Now add a line of decoration along the back. All that work for something you might use for two minutes before breakfast.\n\nCombs turn up often in York. That’s the part I’d keep in mind. The object that took all that patience to make was ordinary.",
+      "sources": [
+        "comb"
+      ]
+    },
+    {
+      "heading": "Back on Coppergate",
+      "text": "The entrance is at 19 Coppergate Walk, inside the shopping centre. Check the centre’s visitor page for admission times before you go. If you’re visiting with children, give them a job on the ride. Ask them to pick a single object they’d need to get ready tomorrow morning.\n\nThen take that question into the gallery. Which parts of their morning would survive a thousand years underground?",
+      "sources": [
+        "visit"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "visit",
+      "title": "JORVIK Viking Centre, visitor guide and Coppergate excavation",
+      "url": "https://www.jorvikvikingcentre.co.uk/visit/"
+    },
+    {
+      "id": "soil",
+      "title": "JORVIK Viking Centre, How did they live?",
+      "url": "https://www.jorvikvikingcentre.co.uk/the-vikings/how-did-they-live/"
+    },
+    {
+      "id": "comb",
+      "title": "York Archaeology, Crafting with Arnleif, Viking combs (PDF)",
+      "url": "https://learning.yorkarchaeology.co.uk/wp-content/uploads/2025/02/JORVIK-Viking-Centre-Worksheets_Crafting-with-Arnleif_Craft-A-Viking-Comb.pdf"
+    }
+  ],
+  "series": "destinations",
+  "published": "2027-01-01",
+  "author": "Viking Legacy & Lore",
+  "category": "Viking destinations · England"
+}

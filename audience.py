@@ -19,13 +19,23 @@ def generate(root,template,episodes,shell,card,episode_path,resources):
     body=body.replace('<a href="/library/">Library</a></nav>', 'Start Here</nav>',1)
     pages['start/index.html']=wrap('Start Here: Viking History & Norse Mythology Podcast','Five starting episodes for Viking Legacy & Lore, with guided routes into history, Norse mythology, voyages and sagas.','/start/',body)
     articles=[]
+    series={'destinations':('Viking destinations','Walk the streets and harbours of the Viking world. Each guide starts with a place you can visit today.'), 'book-reviews':('Book reviews','Find your next book on Viking history and Norse mythology. See who it suits, how it uses evidence and where it falls short.')}
+    collections={key:[] for key in series}
     for file in sorted((root/'content/articles').glob('*.json')):
         a=json.loads(file.read_text())
         if not re.fullmatch(SLUG,a['slug']):raise ValueError('Unsafe article slug')
         if date.fromisoformat(a['published'])>date.today():raise ValueError('Future article publication date')
         if a.get('draft'):continue
-        articles.append(a);url='/articles/'+a['slug']+'/'
+        group=a.get('series')
+        if group and group not in series:raise ValueError('Unknown article series')
+        if group:
+            if len(collections[group])>=100:raise ValueError('Series complete')
+            collections[group].append(a)
+        else:articles.append(a)
+        url='/articles/'+a['slug']+'/'
         body, metadata = render_article(a, refs, root)
+        if group:
+            body=body.replace('</nav>',f' / <a href="/{group}/">{series[group][0]}</a></nav>',1)
         companion_posts = []
         for key in a.get('companion_posts', []):
             if not re.fullmatch(r'(?:blog|stories)/'+SLUG, key):
@@ -50,6 +60,23 @@ def generate(root,template,episodes,shell,card,episode_path,resources):
         pages['articles/'+a['slug']+'/index.html']=page
     articles.sort(key=lambda a:(not bool(a.get('image')),a['title']))
     body='<div class="eyebrow">Articles</div><h1 class="page-title">Follow the story. Find the source.</h1><p class="section-intro">Original reading guides to Viking history and Norse mythology, with visible citations and a route into the podcast.</p><div class="resource-grid">'
+    links=[]
+    for key,items in collections.items():
+        if not items:continue
+        title,summary=series[key]
+        links.append(f'<a href="/{key}/">{title} →</a>')
+        listing=f'<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/articles/">Articles</a></nav><h1 class="page-title">{title}</h1><p class="section-intro">{summary}</p>'
+        items.sort(key=lambda x:x['title'])
+        groups=sorted({x['country'] for x in items}) if key=='destinations' else ['Books']
+        for label in groups:
+            listing+=f'<section><h2>{esc(label)}</h2><div class="resource-grid">'
+            listing+=''.join(article_card(x) for x in items if x.get('country','Books')==label)
+            listing+='</div></section>'
+        if key=='destinations':
+            listing+='<section class="source-note"><h2>Travel partnerships</h2><p>Planning a port visit or a guided trip? <a href="/contact/">Talk to us about sponsoring a destination guide.</a> We label paid partnerships and retain editorial control.</p></section>'
+        pages[key+'/index.html']=wrap(title,summary,'/'+key+'/',listing)
+    if links:
+        body=body.replace('<div class="resource-grid">','<nav class="research-nav" aria-label="Article series">'+''.join(links)+'</nav><div class="resource-grid">')
     body+=''.join(article_card(a) for a in articles)
     body+='</div><div class="support-actions buttons"><a class="button button-secondary" href="/start/">Start listening</a><a class="button button-secondary" href="/library/">Explore the Norse Library</a></div>'
     pages['articles/index.html']=wrap('Viking History & Norse Mythology Articles','Original, cited guides to Viking history and Norse mythology with related podcast episodes and reading paths.','/articles/',body)

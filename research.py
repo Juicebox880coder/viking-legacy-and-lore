@@ -69,6 +69,8 @@ def generate(root,template,episodes,shell,episode_card,episode_path,data):
     body+='</div></section><section id="catalogue" data-research-index><div class="eyebrow">The curated shelves</div><h2>Find your next source</h2><p class="section-intro">Every entry names its creator or institution. Free online describes reading access, not permission to reuse a work. The collection is selective and grows as sources are reviewed.</p>'+filters(resources,[('topic','Topic'),('kind','Source type'),('level','Reading level'),('access','Access')],'Resources')+'<div class="resource-grid">'
     body+=''.join(resource_card(r,episodes,episode_path) for r in resources)+'</div></section>'
     body+='<section class="source-note"><h2>Follow the evidence further</h2><p>A strong understanding grows through comparison, not a promise of complete certainty. Explore the discovery case studies, or read how this collection distinguishes source material from our annotations.</p><a class="text-link" href="/archaeology/">Explore archaeology →</a> · <a class="text-link" href="/library/editorial/">Our source and credit standards →</a></section>'
+    if any(a.get('series')=='book-reviews' and not a.get('draft') for a in (json.loads(f.read_text()) for f in (root/'content/articles').glob('*.json'))):
+        body=body.replace('<a href="#catalogue">','<a href="/book-reviews/">Book reviews</a><a href="#catalogue">',1)
     pages['library/index.html']=wrap('Norse Library','A curated Viking and Norse mythology library: primary texts, credited translations, books, museums and research, with guided reading paths.','/library/',body)
     for p in paths:
         body=local_header(p['title'],p['intro'],'A guided learning path')+'<ol class="reading-path">'

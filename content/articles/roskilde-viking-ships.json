@@ -1,0 +1,64 @@
+{
+  "slug": "roskilde-viking-ships",
+  "city": "Roskilde",
+  "country": "Denmark",
+  "region": "Scandinavia",
+  "title": "Why sink five ships to protect Roskilde?",
+  "description": "Follow a Dublin-built longship to Denmark, then look out over Roskilde Fjord and work out where you’d put a ship in the way.",
+  "intro": "Roskilde, Denmark, sits at the head of a fjord where people once sank ships to block the direct approach to the city. At the Viking Ship Museum, you can see the remains of five vessels from that barrier. One longship began its journey near Dublin.",
+  "path": "ships-and-horizons",
+  "episode_ids": [
+    "Buzzsprout-17149679"
+  ],
+  "sections": [
+    {
+      "heading": "Pick a way in",
+      "text": "Stand by the water in Roskilde and try to picture someone telling you they’ve closed the road into town. Then look at all that open water.\n\nWhich bit would you close?\n\nA ship needs enough water under its keel. If you know where the sailing channel runs, you can make a lot of open water surprisingly difficult to use. Late in the Viking Age, the people defending the approach to Roskilde filled ships with stones and sank them in a channel called Peberrenden, near Skuldelev.\n\nThey came back. About twenty years later, two more vessels went into the barrier. Someone still thought that stretch of water was worth defending.",
+      "sources": [
+        "barrier"
+      ]
+    },
+    {
+      "heading": "Find the Irish oak",
+      "text": "In the ship hall, look for Skuldelev 2. Look at the oak.\n\nResearchers compared the pattern of growth rings in the ship’s oak with dated timber. The match puts the construction of this longship near Dublin around 1042. You can stand in Denmark and get that close to the place and time somebody cut the wood.\n\nThere’s a gap in the story, though. Knowing where a ship was built and where it ended up still leaves you guessing who stood at the steering oar on the way into this fjord.",
+      "sources": [
+        "oak"
+      ]
+    },
+    {
+      "heading": "Save the harbour for last",
+      "text": "Compare the longship with Skuldelev 6, a fishing boat built in western Norway. Try to pick where you’d put a day’s catch. Then try to find room for a long line of rowers.\n\nCheck the museum’s programme before you go. If the Sea Stallion from Glendalough is in the harbour, walk the length of that reconstruction of Skuldelev 2. On the way back, imagine carrying enough stones aboard to put it on the bottom.",
+      "sources": [
+        "ships",
+        "oak",
+        "museum"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "barrier",
+      "title": "Viking Ship Museum, The five Viking ships and the fjord barrier",
+      "url": "https://www.vikingeskibsmuseet.dk/en/visit-the-museum/activities/guided-tours/the-five-viking-ships"
+    },
+    {
+      "id": "oak",
+      "title": "Viking Ship Museum, Skuldelev 2, the great longship",
+      "url": "https://www.vikingeskibsmuseet.dk/en/visit-the-museum/exhibitions/the-five-viking-ships/skuldelev-2/"
+    },
+    {
+      "id": "ships",
+      "title": "Viking Ship Museum, The five Viking ships",
+      "url": "https://www.vikingeskibsmuseet.dk/en/visit-the-museum/exhibitions/the-five-viking-ships/"
+    },
+    {
+      "id": "museum",
+      "title": "Viking Ship Museum, exhibitions and current programme",
+      "url": "https://www.vikingeskibsmuseet.dk/en/"
+    }
+  ],
+  "series": "destinations",
+  "published": "2027-01-01",
+  "author": "Viking Legacy & Lore",
+  "category": "Viking destinations · Denmark"
+}
