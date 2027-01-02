@@ -1,0 +1,55 @@
+{
+  "slug": "viking-dublin-fishamble-street",
+  "city": "Dublin",
+  "country": "Ireland",
+  "region": "Ireland",
+  "title": "Viking Dublin and the amber chips of Fishamble Street",
+  "description": "Walk Fishamble Street in Dublin and follow the scraps of amber that helped archaeologists identify a Viking Age workshop inside a home.",
+  "intro": "On Fishamble Street in Dublin, Ireland, someone worked amber in a Viking Age house and left hundreds of tiny scraps on the floor. Walk the street today, then head to the National Museum of Ireland on Kildare Street to see what people in Viking Ireland made and wore.",
+  "path": "reading-archaeology",
+  "episode_ids": [],
+  "sections": [
+    {
+      "heading": "What would you keep?",
+      "text": "Say you’re digging in Dublin and you find an amber ring. A few feet away there’s a handful of chips, some barely big enough to pick up. Which find would you be more excited about?\n\nGive me the chips.\n\nA finished ring could travel in a pocket. It could change hands half a dozen times before somebody lost it. But the little bits that fly off while you’re shaping it? Who’d bother carrying those across town?",
+      "sources": [
+        "finds"
+      ]
+    },
+    {
+      "heading": "A house on Fishamble Street",
+      "text": "On Fishamble Street, excavators found hundreds of flakes and splinters of amber across the floor of a house. That scatter helped them identify an amber worker’s home. The ring in our little exercise is imaginary. The mess is real.\n\nDublin’s soil preserved wood unusually well. Archaeologists could follow the lines of fences and walkways, pick out houses and see where one property ended and another began. Now you can ask a much better question about those scraps. Whose side of the fence were they on?",
+      "sources": [
+        "finds"
+      ]
+    },
+    {
+      "heading": "Take the question to Kildare Street",
+      "text": "Start on Fishamble Street. Pick a doorway and imagine trying to work out what the person behind it does for a living from the few things they’ve dropped. Don’t go looking for that Viking floor on the pavement. The clue to what went on here came from below it.\n\nThen make your way to the archaeology museum on Kildare Street. Check the museum’s visitor page for opening hours and gallery access before you go. Look for personal ornaments in the Viking Ireland exhibition. Dublin finds include beads, pendants and rings made of amber. Individual objects on view can change.\n\nTry it with a bead. Think about how small the hole has to be, how close you’d dare put it to the edge, and how it would feel to split the thing just as you were finishing up.",
+      "sources": [
+        "visit",
+        "finds"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "finds",
+      "title": "National Museum of Ireland, Viking collections and the Fishamble Street amber workshop",
+      "url": "https://source.museum.ie/en-ie/collections-research/irish-antiquities-division-collections/collections-list-%281%29/viking"
+    },
+    {
+      "id": "visit",
+      "title": "National Museum of Ireland, Archaeology at Kildare Street, visitor information",
+      "url": "https://source.museum.ie/en-ie/museums/archaeology"
+    }
+  ],
+  "series": "destinations",
+  "published": "2027-01-02",
+  "author": "Viking Legacy & Lore",
+  "category": "Viking destinations · Ireland",
+  "related_articles": [
+    "roskilde-viking-ships",
+    "viking-york-coppergate"
+  ]
+}

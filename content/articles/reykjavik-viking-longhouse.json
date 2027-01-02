@@ -1,0 +1,56 @@
+{
+  "slug": "reykjavik-viking-longhouse",
+  "city": "Reykjavík",
+  "country": "Iceland",
+  "region": "Iceland",
+  "title": "A Viking longhouse beneath Reykjavík’s main street",
+  "description": "Visit the Settlement Exhibition in Reykjavík, Iceland. Find a tenth-century longhouse, an older wall and a street you can follow through a thousand years.",
+  "intro": "In Reykjavík, Iceland, you can go below street level at Aðalstræti 16 and stand beside a Viking Age longhouse where people lived around 930 to 1000. The Settlement Exhibition preserves the house right where archaeologists found it. A small piece of wall nearby takes you back even further.",
+  "path": "reading-archaeology",
+  "episode_ids": [
+    "Buzzsprout-19349186"
+  ],
+  "sections": [
+    {
+      "heading": "Look for the north side",
+      "text": "Give yourself a minute to get your bearings downstairs. Follow the outline of the longhouse with your eyes. Where would you put the door if you had to go outside in an Icelandic winter?\n\nNow look just north of the house. There’s a fragment of another wall. It’s easy to spend so much time looking at the longhouse that you miss the older piece of Reykjavík sitting beside it.",
+      "sources": [
+        "hall"
+      ]
+    },
+    {
+      "heading": "Whose house was it?",
+      "text": "The museum dates the wall fragment to around 871. By the time somebody moved into the longhouse around 930, a child who’d watched that earlier wall go up could have been a grandparent.\n\nWere the builders related? The dates alone can’t tell us. And if you’ve come looking for the home of a particular settler, think about what it would take to put a name to those remains.\n\nImagine trying to prove you lived in your own house if all you had to go on was a few feet of wall.",
+      "sources": [
+        "hall"
+      ]
+    },
+    {
+      "heading": "Come back up the street",
+      "text": "Start at Aðalstræti 16 and follow the underground exhibition to number 10. That building went up in 1762. Along the way, look for the model of the town centre as it stood in 1906. See if you can trace the street you walked down to get here.\n\nCheck Reykjavík City Museum’s page for hours and access before you set out. And when you’re back outside, walk from number 10 to number 16 again. See how few steps it takes this time.",
+      "sources": [
+        "street",
+        "hall"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "hall",
+      "title": "Reykjavík City Museum, The Settlement Exhibition, longhouse dates, wall fragment and town model",
+      "url": "https://borgarsogusafn.is/en/exhibitions/the-settlement-exhibition"
+    },
+    {
+      "id": "street",
+      "title": "Reykjavík City Museum, Aðalstræti 10 and 16, visitor information and access",
+      "url": "https://borgarsogusafn.is/en/adalstraeti"
+    }
+  ],
+  "series": "destinations",
+  "published": "2027-01-02",
+  "author": "Viking Legacy & Lore",
+  "category": "Viking destinations · Iceland",
+  "related_articles": [
+    "viking-york-coppergate"
+  ]
+}
