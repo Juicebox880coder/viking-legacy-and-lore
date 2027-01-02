@@ -396,7 +396,9 @@ summary { display:list-item; }
 .reading-article .guide-facts section { margin:0;padding:24px;background:#1c1b19;border-top:2px solid #9a8357; }
 .guide-facts h2 { margin-top:0; }
 .guide-facts p,.guide-facts li { font-size:1rem;line-height:1.75; }
-.guide-table-wrap { overflow-x:auto;max-width:100%; }
+.guide-table-wrap { overflow-x:auto;max-width:100%;scroll-margin-top:6rem; }
+.guide-facts section:has(.guide-table-wrap) { grid-column:1/-1;min-width:0; }
+.guide-table th { overflow-wrap:anywhere; }
 .guide-table { width:100%;border-collapse:collapse;font:1rem/1.6 Georgia,serif; }
 .guide-table th,.guide-table td { text-align:left;padding:10px 12px;border-bottom:1px solid #494134; }
 .guide-table th { font:.8rem/1.5 Arial,sans-serif;color:#d5bd88; }

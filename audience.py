@@ -52,6 +52,11 @@ def generate(root,template,episodes,shell,card,episode_path,resources):
             e=selected[0]
             body=body.replace('</header>', '</header><p><a class="button button-primary" href="'+episode_path(e)+'#listen">Listen to the featured episode →</a></p>', 1)
         body+='<section class="guide-next"><h2>Continue exploring</h2>'
+        for slug in a.get('related_articles', []):
+            if not re.fullmatch(SLUG,slug) or slug==a['slug']:
+                raise ValueError('Invalid related article')
+            related=json.loads((root/'content/articles'/(slug+'.json')).read_text())
+            body+=f'<p><a class="text-link" href="/articles/{slug}/">{esc(related["title"])} →</a></p>'
         if selected:body+='<p>Related by subject; the episodes are not presented as sources for this article.</p><div class="grid">'+''.join(card(e) for e in selected)+'</div>'
         body+='<div class="support-actions buttons"><a class="button button-secondary" href="/library/paths/'+a['path']+'/">Follow the reading path</a><a class="button button-secondary" href="/articles/">Explore all illustrated guides</a><a class="button button-secondary" href="/start/">Start listening</a></div></section>'
         page=wrap(a['title'],a['description'],url,body,'Article',metadata)

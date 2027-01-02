@@ -28,6 +28,10 @@ def render(a, resources, root):
     category = a.get('category', 'A reader’s guide')
     cls = 'reading-article illustrated-article' if illustrated else 'reading-article'
     body = f'<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/articles/">Articles</a></nav><article class="{cls}"><header><div class="eyebrow">{esc(category)}</div><h1 class="page-title">{esc(a["title"])}</h1><p class="meta">By {esc(a["author"])} · <time datetime="{a["published"]}">{a["published"]}</time></p><p class="section-intro">{esc(a["intro"])}</p></header>'
+    if any(s.get('table') for s in a['sections']):
+        body += '<div class="guide-actions">' + ''.join(
+            f'<a class="text-link" href="#table-{i}">Jump to {esc(section["table"].get("label","the table"))} ↓</a>'
+            for i, section in enumerate(a['sections'], 1) if section.get('table')) + '</div>'
     if illustrated:
         body += f'<figure class="guide-figure"><a href="{esc(a.get("pin_image",a["image"]))}" aria-label="Open the full-size illustration"><img src="{esc(a["image"])}" width="1000" height="1500" alt="{esc(a["image_alt"])}" fetchpriority="high"></a><figcaption>{esc(a.get("image_caption","Original illustration by Viking Legacy & Lore."))}</figcaption></figure>'
     if a.get('pin_image'):
@@ -48,7 +52,7 @@ def render(a, resources, root):
             if p.strip():body+='<p>'+esc(p)+'</p>'
         if s.get('bullets'):body+='<ul>'+''.join('<li>'+esc(t)+'</li>' for t in s['bullets'])+'</ul>'
         if s.get('table'):
-            t=s['table'];body+='<div class="guide-table-wrap" role="region" aria-label="'+esc(s['heading'])+' reference table" tabindex="0"><table class="guide-table"><thead><tr>'+''.join('<th scope="col">'+esc(h)+'</th>' for h in t['headers'])+'</tr></thead><tbody>'
+            t=s['table'];body+=f'<div id="table-{i}" class="guide-table-wrap" role="region" aria-label="'+esc(s['heading'])+' reference table" tabindex="0"><table class="guide-table"><thead><tr>'+''.join('<th scope="col">'+esc(h)+'</th>' for h in t['headers'])+'</tr></thead><tbody>'
             for row in t['rows']:
                 if len(row)!=len(t['headers']):raise ValueError('Article table column mismatch')
                 body+='<tr>'+''.join('<td>'+esc(cell)+'</td>' for cell in row)+'</tr>'

@@ -1,8 +1,8 @@
 {
   "slug": "younger-futhark-reference",
-  "title": "Younger Futhark: a careful guide to the Viking Age’s sixteen runes",
-  "description": "A clear Younger Futhark chart with all sixteen long-branch runes, conventional transliteration and a practical guide to reading inscriptions responsibly.",
-  "intro": "A rune is a letter before it is a decorative symbol. The Younger Futhark gives us a way into Viking Age names, memorials and everyday writing—but recognising a shape is only the first step toward understanding an inscription. This reference keeps the alphabet, the scholarly reading and the translation distinct.",
+  "title": "Younger Futhark Chart: All 16 Viking Runes",
+  "description": "See all 16 long-branch Younger Futhark runes with their transliteration labels. Download the chart and learn why one rune could stand for several sounds.",
+  "intro": "Which rune did a Viking carver use for the sound of g? Look for k. The Younger Futhark had just 16 letters, so some did double duty. The chart gives each long-branch rune its usual scholarly label. Reading a name takes one more step.",
   "episode_ids": [],
   "path": "sagas-and-language",
   "sections": [
@@ -22,6 +22,7 @@
         "rune-museum"
       ],
       "table": {
+        "label": "the 16-rune chart",
         "headers": [
           "Position",
           "Long-branch rune",
@@ -185,5 +186,6 @@
   "pin_image": "/illustrated-guides/younger-futhark-reference-pin.png",
   "image_alt": "Sixteen long-branch Younger Futhark runes in order, each paired with its conventional transliteration; notes distinguish the ą and a runes, and ʀ from r.",
   "image_caption": "Original controlled-typography reference chart. Long-branch Younger Futhark; modern reference forms, not an ancient inscription. Transliteration conventions and sound values vary by period and edition. The complete accessible table appears below.",
-  "layout": "infographic"
+  "layout": "infographic",
+  "reviewed": "2027-01-01"
 }
