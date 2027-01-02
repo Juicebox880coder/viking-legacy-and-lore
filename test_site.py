@@ -14,6 +14,22 @@ class Links(HTMLParser):
         for k in ('href','src'):
             if k in a:self.links.append(a[k])
 class SiteTests(unittest.TestCase):
+    def test_book_links(self):
+        import book_reviews as br
+        self.assertEqual(br.product_link('659880860X'),'https://link.amazon/B0fpAmFXK')
+        self.assertEqual(br.product_link('0123456789'),'https://www.amazon.com/dp/0123456789/ref=nosim?tag=vikinglegacya-20')
+        for invalid in (None, '', 'abc/?tag=x', 'http://foo'):
+            with self.assertRaises(ValueError):br.product_link(invalid)
+        for f in (build.ROOT/'content/articles').glob('*.json'):
+            a=json.loads(f.read_text())
+            if a.get('series')!='book-reviews' or a.get('draft'):continue
+            page=(build.PUBLIC/'articles'/a['slug']/'index.html').read_text()
+            href=br.product_link(a['book']['asin'])
+            self.assertIn('href="'+href+'" rel="sponsored nofollow"',page)
+            self.assertLess(page.index(br.DISCLOSURE),page.index(href))
+            self.assertIn('Our assessment',page)
+            self.assertTrue(all(label in page for label in br.CRITERIA))
+
     def test_generated_links_and_headings(self):
         for f in build.PUBLIC.rglob('*.html'):
             p=Links();p.feed(f.read_text());self.assertEqual(p.h1,1,str(f))

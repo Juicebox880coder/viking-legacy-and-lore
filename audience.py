@@ -1,5 +1,6 @@
 """Entry points and original, cited editorial articles."""
 import json,re
+import book_reviews
 from datetime import date
 from research import esc,SLUG,local_header
 from illustrated import render as render_article, article_card
@@ -36,6 +37,8 @@ def generate(root,template,episodes,shell,card,episode_path,resources):
         body, metadata = render_article(a, refs, root)
         if group:
             body=body.replace('</nav>',f' / <a href="/{group}/">{series[group][0]}</a></nav>',1)
+        if group=='book-reviews':
+            body=book_reviews.render(body,a['book'])
         companion_posts = []
         for key in a.get('companion_posts', []):
             if not re.fullmatch(r'(?:blog|stories)/'+SLUG, key):
@@ -66,6 +69,8 @@ def generate(root,template,episodes,shell,card,episode_path,resources):
         title,summary=series[key]
         links.append(f'<a href="/{key}/">{title} →</a>')
         listing=f'<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/articles/">Articles</a></nav><h1 class="page-title">{title}</h1><p class="section-intro">{summary}</p>'
+        if key=='book-reviews':
+            listing+='<p>'+book_reviews.DISCLOSURE+'</p>'
         items.sort(key=lambda x:x['title'])
         groups=sorted({x['country'] for x in items}) if key=='destinations' else ['Books']
         for label in groups:

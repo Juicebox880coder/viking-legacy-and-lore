@@ -1,0 +1,102 @@
+{
+  "slug": "norse-viking-mythology-ziggy-quinete",
+  "series": "book-reviews",
+  "category": "Book review · First look",
+  "title": "Ziggy Quinete’s Encyclopedia of Mythical Creatures: Norse and Viking Mythology",
+  "description": "A first look at Ziggy Quinete’s illustrated bestiary. Where do the old stories about the sea end and the storyteller’s imagination begin?",
+  "intro": "Look at the women in the waves on page eight. Follow a strand of hair down toward the water and try to decide where it ends. That’s the best argument for opening this book.",
+  "author": "Viking Legacy & Lore",
+  "published": "2027-01-01",
+  "path": "gods-and-myths",
+  "episode_ids": [],
+  "book": {
+    "asin": "659880860X",
+    "edition": "Paperback · Gargoyle Collective, 2025 · ISBN 9786598808600",
+    "scope": "We reviewed the paperback sample, especially pages 8–11. Our scores apply only to those pages.",
+    "ratings": [
+      [
+        3,
+        "The names and family ties hold up. The sailors’ stories need more evidence."
+      ],
+      [
+        2,
+        "Quinete names medieval texts but leaves you hunting for individual passages."
+      ],
+      [
+        4,
+        "Short entries make it easy to dip in. The paragraphs get dense."
+      ],
+      [
+        5,
+        "The wave illustration gives you a reason to turn back a page."
+      ],
+      [
+        4,
+        "A strong starting point for a sketchbook or a reading list."
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Nine daughters, one sea",
+      "text": "The sea has a family. Ægir and Rán have nine daughters. If you’ve ever watched the wind catch the top of a wave and send it racing ahead of the rest, you can see why a poet might give each one a name.\n\nSatoshi Watanabe’s illustration gives the sisters faces. Turn the page and Ziggy Quinete takes you from their names to the stories sailors might have told about them. Try reading the entry first, then go back to the picture. Which sister would you least like to see coming over the bow?",
+      "sources": [
+        "edition",
+        "sea"
+      ]
+    },
+    {
+      "heading": "Who put the book together?",
+      "text": "Quinete is a writer and journalist who founded the Gargoyle Collective. This third volume in his Mythical Creatures series pairs Watanabe’s illustrations with short accounts of figures ranging from elves to the wolf Fenrir.\n\nIt’s a book for browsing. If you’re looking for one continuous tale to read aloud, you’ll spend a fair bit of the evening supplying the connections yourself.",
+      "sources": [
+        "edition"
+      ]
+    },
+    {
+      "heading": "Where the trail goes cold",
+      "text": "Page nine says sailors saw the sisters at twilight, holding hands above the breakers. It’s a wonderful detail. Where did it come from?\n\nYou can find the nine names together in Snorri Sturluson’s Skáldskaparmál. The passage names their parents, too. But it doesn’t give us that twilight sighting, and the page doesn’t point to a sailor’s account. If you’re going to repeat the story, that’s a distinction worth keeping.\n\nThe elf entry on page eleven gives you a firmer lead. Quinete points to Gylfaginning, where you can check the contrast between light elves and dark elves for yourself.\n\nThe National Museum of Denmark raises a harder question about the sources themselves. Medieval writers recorded many of these traditions centuries after the practices they described. Even when you can find the passage, you’ve still got to ask whose voice you’re hearing.",
+      "sources": [
+        "sea",
+        "elves",
+        "museum"
+      ]
+    },
+    {
+      "heading": "Two readers, two uses",
+      "text": "On Goodreads, J.B. Halden picked up the book for a writing project and appreciated how easily the recurring format let them find a detail again. Another reader, Chris, found the stories easy to remember and especially liked the connections between the creatures and fate.\n\nIf you’re buying for someone who draws, start with the sisters. Give them a pencil and ask them to draw a wave that looks like it’s made up its mind.",
+      "sources": [
+        "readers"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "edition",
+      "title": "Ziggy Quinete, Encyclopedia of Mythical Creatures — Norse and Viking Mythology, illustrated by Satoshi Watanabe (2025)",
+      "url": "https://books.google.com/books/about/Encyclopedia_of_Mythical_Creatures_Norse.html?id=PVeL0QEACAAJ",
+      "note": "Google Books catalogue and author profile. The illustrations and text discussed here are from the publisher’s paperback sample, pp. 8–11."
+    },
+    {
+      "id": "sea",
+      "title": "Snorri Sturluson, Skáldskaparmál, translated by Arthur G. Brodeur (1916), names for the sea",
+      "url": "https://www.mythopedia.com/library/prose-edda-brodeur-1916/skaldskaparmal/"
+    },
+    {
+      "id": "elves",
+      "title": "Snorri Sturluson, Gylfaginning, translated by Arthur G. Brodeur (1916), chapter XVII",
+      "url": "https://en.wikisource.org/wiki/The_Prose_Edda_%281916_translation_by_Arthur_Gilchrist_Brodeur%29/Gylfaginning"
+    },
+    {
+      "id": "museum",
+      "title": "National Museum of Denmark, Odin, Tor and the other Norse Gods",
+      "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-late-iron-age/iron-age-gods/odin-tor-and-the-other-norse-gods/",
+      "note": "Background on the age and reliability of medieval accounts."
+    },
+    {
+      "id": "readers",
+      "title": "Goodreads community reviews of Quinete’s Norse and Viking Mythology",
+      "url": "https://www.goodreads.com/book/show/239248700-encyclopedia-of-mythical-creatures---norse-and-viking-mythology",
+      "note": "Reader reactions to the work across editions. The scores here are our own."
+    }
+  ]
+}

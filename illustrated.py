@@ -68,9 +68,10 @@ def render(a, resources, root):
 
 def article_card(a):
     url='/articles/'+a['slug']+'/'
+    action = 'Read the review' if a.get('series')=='book-reviews' else 'Read the guide'
     body='<article class="resource-card guide-card">'
     if a.get('image'):
         body+=f'<a href="{url}" tabindex="-1" aria-hidden="true"><img src="{esc(a["image"])}" alt="" width="1000" height="1500" loading="lazy" decoding="async"></a>'
     if a.get('category'):body+='<div class="meta">'+esc(a['category'])+'</div>'
-    body+=f'<h2><a href="{url}">{esc(a["title"])}</a></h2><p>{esc(a["description"])}</p><a class="text-link" href="{url}">Read the guide →</a></article>'
+    body+=f'<h2><a href="{url}">{esc(a["title"])}</a></h2><p>{esc(a["description"])}</p><a class="text-link" href="{url}">{action} →</a></article>'
     return body
